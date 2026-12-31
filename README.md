@@ -23,12 +23,7 @@ Two agents in plain Python:
 - The **creator** turns one day's news into a 9x9 crossword with 8 connected words. After each round it changes its own settings.
 - The **player** plays each puzzle as three personas: a sports fan, an entertainment fan and a current affairs fan. It never changes and never sees the answers.
 
-```mermaid
-flowchart LR
-  C[Creator] -->|news puzzle| P[Player]
-  P -->|scores| L[Learning step]
-  L -->|new settings| C
-```
+**The loop:** news → creator makes a puzzle → player tries it → scores → creator changes its settings → next day
 
 Target: each persona solves 5 or 6 of the 8 words.
 
