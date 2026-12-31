@@ -182,4 +182,4 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing. All results are kept.
 - How we checked it: `python run.py compare`, and `python brief/check_puzzle.py` gave PASS for all 3 final files.
 - What I should learn from this: getting closer in training is not proof. A fair test on the same days can show the opposite.
-- Git commit: (added with the next commit)
+- Git commit: e1f3b05
