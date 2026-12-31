@@ -1,17 +1,17 @@
 # Master prompt: news crossword engine that learns
 
-You are a senior AI engineer building this project with me. I must explain every part of it in a live interview, so use simple code and simple English.
+You are a senior AI engineer building this project with me. I must explain every part in a live interview, so use simple code and simple English. I want to submit as early as possible.
 
-The source of truth is `brief/` (assignment PDF, `sample_puzzle.json`, `check_puzzle.py`). If this file conflicts with the PDF, follow the PDF and tell me. Never edit `check_puzzle.py`.
+**Order when things conflict:** the assignment PDF in `brief/`, then this file, then older messages. `PROMPTS.md` is an old plan and is no longer followed. Never edit `brief/check_puzzle.py`.
 
 ## Goal
 
-Two agents in Python:
+Two agents in plain Python, with JSON files and no agent framework:
 
-1. **Creator**: turns one day's news into a 9x9 crossword with exactly 8 connected words, and improves itself after each round.
-2. **Player**: plays each puzzle as three personas. It never changes.
+1. **Creator**: makes 9x9 news crosswords with exactly 8 connected words and improves itself after each round.
+2. **Player**: plays each puzzle as 3 personas. It never changes.
 
-Target: each persona solves 5 or 6 of the 8 words.
+Target: each persona solves 5 or 6 of the 8 words. **Everything must cost $0.**
 
 | Persona | Reads full articles on | Everything else | Gives up after |
 |---|---|---|---|
@@ -19,127 +19,76 @@ Target: each persona solves 5 or 6 of the 8 words.
 | entertainment_fan | entertainment | headlines only | 4 misses in a row |
 | current_affairs_fan | current_affairs | headlines only | 6 misses in a row |
 
-## Setup
+## Dates (IST)
 
-- **Everything must cost $0.** Never use a paid API, start a trial that needs a card, or ask me to turn on billing.
-- LLM: Gemini API free tier. The key is in the `GEMINI_API_KEY` environment variable, from a Google AI Studio project with billing off.
-- Model: a current free Flash-Lite model for both agents, because it has the largest free daily quota. Check the exact model ID in the current docs.
-- Free limits change. Ask me to read my real limits in AI Studio, then put them in `config.json`. Until then, assume 10 requests a minute and 400 a day.
-- News: free Guardian developer key in the `GUARDIAN_API_KEY` environment variable.
-- Keep all LLM calls behind one small `llm.py` file, so we can switch to a free local Ollama model if needed.
-- Do not use or ask for `ANTHROPIC_API_KEY`.
-- Submission date: ask me before choosing news dates
-- Plain Python, JSON files, no agent framework. Use the LLM for language and judgement. Use code for the grid, rules, scoring and validation.
+- Training news: 2026-12-23 to 2026-12-27.
+- Final news: the 3 days before `submission_date`.
+- `submission_date`: 2026-12-31. If we pass midnight, change it to 2027-01-01 and do not retrain.
+- Dates live only in `config.json`. Never use final days for training, testing or tuning.
 
-## Staying inside the free quota
+## News
 
-- Code tracks requests and tokens, waits between calls, and handles 429 errors with backoff.
-- Cache every successful LLM response.
-- When the daily quota is used up, save progress and exit cleanly. The same command continues later from the same point, with no settings changed.
-- Never switch models in the middle of a run. If the model changes, archive the run and restart all 5 rounds.
-- Put several items in one creator call where quality allows. Limit rewrites to 2 per puzzle.
-- Trim articles to a fixed length that is the same in every round. The creator may only use text that is inside the trimmed article.
-- Before each real run, estimate the number of requests and compare it with the quota left.
+- Do not use the Guardian. Its terms, section 6(g)(i)(C), ban using its content with AI to generate content.
+- Use freenewsapi.ai with `NEWS_API_KEY`.
+- Free articles arrive 24 hours late. Warn if a day's news is incomplete.
+- Use an allowlist of publishers, including Indian ones. Check their terms and robots.txt, and remove any that ban AI use. If too few remain, suggest Creative Commons sources.
+- Set each article's topic once: URL sections and keywords first, Flash-Lite only if unclear. Both agents use the same saved articles and topics.
+- Every clue and answer comes from an article published on the puzzle's `news_date`.
 
-## Rules that must never be broken
+## Models (one `GEMINI_API_KEY`)
 
-1. The player never sees answers, source links or creator settings. It gets a separate `PlayerView` object.
-2. The player's model, prompt and settings are the same in every round. Log a hash to prove it.
-3. The player has no memory between puzzles.
-4. The creator learns only from official plays. It never tests a draft puzzle on the player.
-5. Every clue and answer comes from an article published on the puzzle's `news_date`.
-6. Nobody edits prompts, code or settings between rounds of a run. If code or prompts change, archive the old run and restart all 5 rounds from `policy_v0.json`.
-7. The final 3 days are not used in training or for tuning.
-8. Never invent results, choose the best run, or hide a bad result.
-9. Do not hide a solution in the code. The starting policy must be neutral.
-10. API keys never go in code, logs or git.
+| Model | Limits (RPM / TPM / RPD) | We send at most | Used for |
+|---|---|---|---|
+| gemini-helium | 5 / 250000 / 20 | 4 a minute | all 8 clues in one request; the learning step |
+| gemini-3.5-flash-lite | 15 / 250000 / 500 | 12 a minute | candidate words, fact checks, unclear topics, the whole player |
 
-## Design
+- Normal code does the grid, rules, scoring and validation.
+- Each job has a fixed model in `config.json`. All calls go through `llm.py`.
+- Cache responses. At a daily limit: save, stop, and resume later with the same command.
+- Never change a model, prompt or code during a run. If one changes, archive the run and restart all 5 rounds.
 
-### News
-- Use a source with search by date and full text. Try the Guardian Open Platform API first, after checking its docs and terms.
-- Save one fixed article set per day: title, URL, date, full text, topic. Both agents use the same set.
-- Code sets the topic from the news section. State the timezone used for dates.
-- 5 different training days, then 3 later unseen final days. The last final day is the day before submission.
+## Must be true
 
-### Creator
-1. LLM extracts 25-40 candidate answers: single words, A-Z, 3-9 letters, with a source article and supporting sentence.
-2. Code checks each answer appears in its article. Reject obscure words, duplicates and shared roots.
-3. Code builds the grid by backtracking with random restarts. Side-by-side letters must not form extra words. Numbering must match `check_puzzle.py`.
-4. LLM writes clues from the source article only. One clear answer, no answer or root in the clue, fun to read, no deaths or tragedies.
-5. A separate LLM check confirms the source supports each clue. Rewrite or replace failures.
+1. The player never sees answers, source links or creator settings. It gets a separate `PlayerView`. It has no memory between puzzles. Its model, prompt and settings are the same every round, proved by a logged hash.
+2. The creator learns only from official plays and never tests a draft on the player.
+3. After each round the creator updates `policy.json` by itself, with evidence, a reason and a prediction. It checks that prediction in the next round. Code limits all changes. Every version is saved.
+4. The starting policy is neutral. No solution is hidden in the code.
+5. `python run.py train` runs all 5 rounds. `python run.py final` makes the 3 final puzzles.
+6. The code writes `improvement_log.json` and `improvement_log.md`.
+7. Compare the starting and final policies on the final days only if quota is left. If skipped, say so. Never feed the result back to the creator.
+8. Never invent or hide results, choose the best run, or re-run to get better scores.
 
-`policy.json` controls: topic mix, share of answers visible in headlines, clue directness (1-5), answer length and familiarity, target crossings, and up to 10 learned clue-writing lessons.
+## Player rules
 
-### Player
 - Each turn it sees clues, word lengths, known letters and past guesses. It picks one unattempted word and guesses, or returns `""`.
-- One attempt per word. Only correct answers go into the grid.
-- A wrong or empty guess is a miss. A correct guess resets the count. Code enforces the limits.
+- One attempt per word. Only correct answers go into the grid. A wrong or empty guess is a miss. A correct guess resets the count. Code enforces the limits.
 
-### Learning loop
-After each round the creator automatically:
-1. Reads every attempt and score.
-2. Links hits, misses and unattempted words to their features.
-3. Finds likely causes using evidence from all rounds so far.
-4. Makes at most 3 small policy changes, each with evidence, a reason and a prediction.
-5. Checks the prediction next round, then keeps, adjusts or reverses the change.
+## Clue rules
 
-Code validates and limits all changes. Save every version: `policy_v0.json`, `policy_v1.json` and so on.
+One clear answer. No answer or root in the clue. Fun to read. No deaths or tragedies. Supported by the source article.
 
-### Proof of improvement
-- Metric: distance from the 5-6 range, averaged over personas. Scores of 5 and 6 count as 0.
-- After training, compare the starting and final policies on the same 3 final days.
-- If quota allows, repeat each play 3 times, on a later day if needed, to measure randomness. Play 1 is always the official one.
-- Never feed comparison results back to the creator.
+## Key safety
 
-### Commands
-- `python run.py train`: all 5 rounds, no human input
-- `python run.py final`: frozen policy, creates `final-1.json` to `final-3.json`
-- `python run.py compare`: starting policy vs final policy
+- Keys stay only in `.env`. Never open, print, log or commit it. Only the program loads it.
+- `.gitignore` covers `.env`, saved articles, the LLM cache and logs with article text.
+- `hooks/pre-commit` blocks keys. Turn it on with `git config core.hooksPath hooks`.
+- Never use `git add .` or `git add -A`. Never push without my yes.
 
-Cache news and LLM responses, retry failed calls, resume after a crash, and stop cleanly at the free quota limit.
+## Documents (short, true, simple English)
 
-## Build tracking (required)
+- `docs/BUILD_LOG.md`: every failure, fix, feature and change, with real errors. Never delete old entries. Times come from the system clock and commits from git.
+- `docs/DECISIONS.md`: what we chose, why, other options and the downside.
+- `docs/RUNS.md`: every real run, including bad ones.
+- `docs/INTERVIEW_STORY.md`: why we chose each model and tool, problems and solutions, what I learned, and short spoken answers. Mark a problem "solved" only after it is built and tested. Do not claim Helium writes better clues unless we test it.
 
-I need an honest history for my interview. Update it while you work, not at the end.
+## How to work
 
-### `docs/BUILD_LOG.md`
-Add an entry whenever something fails, a bug is fixed, a feature is added, or the design changes. Never delete old entries. If an entry was wrong, add a correction.
-
-```
-## [number] Short title
-- Date and time:
-- Type: failure / fix / feature / design change / experiment
-- What we wanted:
-- What happened: (paste the real error or real numbers)
-- Root cause: (write "not confirmed" if unsure)
-- What we tried that did not work:
-- What we changed: (files)
-- How we checked it: (command and real result)
-- What I should learn from this: (1-2 simple sentences)
-- Git commit:
-```
-
-### `docs/DECISIONS.md`
-One entry for each important choice: the decision, options considered, why we chose this, its downside, and what would make us change it.
-
-### `docs/RUNS.md`
-One row for every train, final and compare run, including failed and abandoned ones: run ID, date, git commit, news dates, scores, requests used, and why it was run or stopped.
-
-### `docs/INTERVIEW.md`
-After each step, add what we built in simple words, how the data flows, 3 likely interview questions with short answers, and a small live change I could be asked to make.
-
-### Tracking rules
-- Record only things that really happened. Never invent a failure to make a better story.
-- Get times from the system clock and commits from git.
-- Keep `improvement_log.json` separate. It is written by the program and records what the creator learned. `BUILD_LOG.md` records what we did as developers.
-- Make a small git commit after each working change. Put the hash in the log with the next commit.
-
-## How to work with me
-
-- Do only the step I ask for, then stop.
-- Before coding a step, say in a few lines what you will build and why.
-- Run the tests and show real output. Never say something works if you did not run it.
-- If a fix fails twice, stop guessing. Find the root cause and log it.
-- Test with fake LLM responses before using free quota. Ask before any real run and give me a request estimate.
-- End each step with: what works, what is untested, which logs you updated, and what comes next.
+- Order: grid, news, player, creator, learning loop, final run. Test and commit after each part, and update the documents.
+- Test with fake responses first. Before the real training run, do one full fake run, and check for answer leaks and final days used in training.
+- If a fix fails twice, stop guessing and find the root cause.
+- Do not wait between parts. Stop only for:
+  1. publisher list approval
+  2. approval before the real training run, with estimated requests per model
+  3. approval before the final run
+  4. a problem you cannot solve
+- At the end: run `check_puzzle.py` on all 3 final files and show the real output. Show every clue, answer and source link. Write `README.md` and `docs/ONE_PAGE_FACTS.md` from real results only. List what is done and what is missing.
