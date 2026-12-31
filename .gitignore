@@ -10,9 +10,7 @@ __pycache__/
 .vscode/
 
 # full article text and raw LLM traffic (news text is not ours to publish)
-data/news/
-data/cache/
-data/logs/
+data/
 
 # assignment PDF: not ours to publish
 brief/*.pdf

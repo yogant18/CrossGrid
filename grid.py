@@ -189,10 +189,11 @@ def score_grid(crossings, words, topic_mix, target_crossings):
 # ---------- the main function ----------
 
 def build_grid(candidates, seed=0, restarts=200, time_limit=10.0,
-               topic_mix=None, target_crossings=None):
+               topic_mix=None, target_crossings=None, extra_score=None):
     """Return {"ok": True, "grid", "words", ...} or {"ok": False, "reason"}.
 
     candidates: list of dicts with at least "answer" and "topic".
+    extra_score: optional function that gives points to a list of 8 words.
     The same seed gives the same grid, unless the time limit stops the search.
     """
     topic_mix = topic_mix or EVEN_MIX
@@ -219,6 +220,8 @@ def build_grid(candidates, seed=0, restarts=200, time_limit=10.0,
         words_used = [usable[p[0]] for p in placed]
         crossings = sum(len(directions) == 2 for _, directions in cells.values())
         score = score_grid(crossings, words_used, topic_mix, target_crossings)
+        if extra_score:
+            score += extra_score(words_used)
         valid += 1
         if best is None or score > best["score"]:
             best = {"score": score, "crossings": crossings, "cells": cells}
