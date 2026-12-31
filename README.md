@@ -25,11 +25,10 @@ Two agents in plain Python:
 
 ```mermaid
 flowchart LR
-  N[One day of news] --> C[Creator makes a puzzle]
-  C --> P[Player tries it as 3 personas]
-  P --> S[Scores]
-  S --> L[Creator changes its own settings]
-  L -->|next day| C
+  N[News] --> C[Creator]
+  C -->|puzzle| P[Player]
+  P -->|scores| L[Learning step]
+  L -->|new settings| C
 ```
 
 Target: each persona solves 5 or 6 of the 8 words.
