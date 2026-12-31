@@ -36,7 +36,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: grid.py, MAX_STEPS from 300 to 20, which took 0.017 seconds per valid grid. tests/test_grid.py now allows 50 restarts, because 5 random tries can fail by bad luck.
 - How we checked it: `python -m unittest discover tests` gave 19 tests OK. `python benchmark_grid.py` gave the table in entry 5.
 - What I should learn from this: with random search, giving up early and starting again can beat searching deeper.
-- Git commit: (added with the next commit)
+- Git commit: 75f39d4
 
 ## [4] A test had the wrong position
 - Date and time: 2026-12-31 15:16 +0530
@@ -48,7 +48,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: tests/test_grid.py, moved the words up one row.
 - How we checked it: `python -m unittest discover tests` gave 19 tests OK.
 - What I should learn from this: when a test fails, the test itself can be the bug.
-- Git commit: (added with the next commit)
+- Git commit: 75f39d4
 
 ## [5] Grid engine and validator
 - Date and time: 2026-12-31 15:16 +0530
@@ -70,7 +70,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: grid.py, benchmark_grid.py, tests/
 - How we checked it: 19 tests OK. Our checker and check_puzzle.py gave the same verdict on the sample, 8 hand-made broken grids and 1000 randomly changed grids.
 - What I should learn from this: more candidate words make the grid much easier to build.
-- Git commit: (added with the next commit)
+- Git commit: 75f39d4
 
 ## [6] Real API keys were put in the template file
 - Date and time: 2026-12-31 15:16 +0530
@@ -82,4 +82,4 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: moved the file to .env (ignored by git), restored a blank .env.example with a clearer note.
 - How we checked it: searched all commits and trackable files for both values: 0 matches.
 - What I should learn from this: .env.example is public, .env is private.
-- Git commit: (added with the next commit)
+- Git commit: 75f39d4
