@@ -144,3 +144,10 @@ Update to decisions 3 and 6: the plan was approved, so both are now accepted. De
 - Why: the score is compared with the AI readers, and they get no help.
 - Downside: the race is still not equal. A person can fix letters, but the AI has one guess per word. The page says this.
 - What would change it: a "one guess per word" mode for people.
+
+## 21. Vercel hosts the website from the GitHub repo
+- Status: accepted
+- Options: upload web/ by hand; connect the GitHub repo and publish only web/
+- Why: it is free, and each push to GitHub updates the site.
+- Downside: a bad push also goes live. After new results, `python build_web.py` must be run before the push.
+- What would change it: needing a check before each release.

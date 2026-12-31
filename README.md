@@ -1,13 +1,46 @@
-# CrossGrid: a news crossword engine that learns
+<h1 align="center">CrossGrid</h1>
+
+<p align="center">
+  <a href="https://crossgrid-five.vercel.app/"><img src="docs/media/crossgrid-3d.webp" width="460" alt="The words CROSS and GRID crossing at the letter R, made of turning 3D letter cubes"></a>
+</p>
+
+<p align="center"><b>Real news goes in. A crossword comes out. Three AI readers play it, and the puzzle maker tries to learn.</b></p>
+
+<h3 align="center"><a href="https://crossgrid-five.vercel.app/">▶ Play it now: crossgrid-five.vercel.app</a></h3>
+
+<p align="center">
+  <a href="https://crossgrid-five.vercel.app/"><img src="docs/media/demo-3d.webp" width="860" alt="The CrossGrid website on a turning laptop and phone: solving a puzzle, the finish animation, the AI replay and the learning charts"></a>
+</p>
+
+<p align="center"><sub>The real website, played by a script. Spoiler: it shows the answers of the 30 December puzzle.</sub></p>
+
+On the website you can play the 3 final crosswords, race the three AI readers and replay their guesses, and see how the puzzle maker learned.
+
+## The idea
 
 Two agents in plain Python:
 
 - The **creator** turns one day's news into a 9x9 crossword with 8 connected words. After each round it changes its own settings.
-- The **player** plays each puzzle as three personas. It never changes and never sees the answers.
+- The **player** plays each puzzle as three personas: a sports fan, an entertainment fan and a current affairs fan. It never changes and never sees the answers.
+
+```mermaid
+flowchart LR
+  N[One day of news] --> C[Creator makes a puzzle]
+  C --> P[Player tries it as 3 personas]
+  P --> S[Scores]
+  S --> L[Creator changes its own settings]
+  L -->|next day| C
+```
 
 Target: each persona solves 5 or 6 of the 8 words.
 
-**Result:** scores moved closer to the target in training, but on 3 unseen days the learned policy did worse than the starting policy (average distance 0.778 against 0.333, lower is better). See [docs/ONE_PAGE_FACTS.md](docs/ONE_PAGE_FACTS.md).
+## Did it learn?
+
+| Average distance from the target (lower is better) | Learned settings | Starting settings |
+|---|---|---|
+| 3 unseen days | 0.778 | **0.333** |
+
+**No, not in the real test.** Scores moved closer to the target in training (distance 2.0 in round 1, 0.667 in round 5), but on 3 unseen days the learned settings did worse than the starting ones. See [docs/ONE_PAGE_FACTS.md](docs/ONE_PAGE_FACTS.md).
 
 ## Where to look
 
@@ -21,7 +54,7 @@ Target: each persona solves 5 or 6 of the 8 words.
 
 ## Website
 
-`python build_web.py` makes a static site in `web/`: play the 3 final crosswords, compare your score with the AI readers, and see how the creator learned. It needs no keys and no server. To open it: `python -m http.server -d web 8000`, then go to http://localhost:8000.
+Live at https://crossgrid-five.vercel.app/. `python build_web.py` makes it again as a static site in `web/`. It needs no keys and no server. To open it on your computer: `python -m http.server -d web 8000`, then go to http://localhost:8000.
 
 ## Setup
 

@@ -223,4 +223,15 @@ Old entries are never deleted. Mistakes get a correction entry.
 - Type: change
 - What we changed: the co-author line for the AI coding assistant was removed from the commit messages. Files, dates and titles stayed the same. The commit hashes changed again, so the hashes in this log and in RUNS.md were updated.
 - How we checked it: the files before and after are identical.
-- Git commit: added with the next commit
+- Git commit: a24c1ab
+
+## [21] The website is live, after a wrong first deploy
+- Date and time: 2026-12-31 18:30 +0530
+- Type: fix
+- What we wanted: only the web folder online, on Vercel's free plan.
+- What happened: the first deploy came from the whole GitHub repo. The main link showed "404 NOT_FOUND", the game was at /web/, and files such as run.py and final/final-1.json could be opened.
+- Root cause: Vercel served the root folder of the repo, not web/.
+- What we changed: vercel.json in the root folder now says that web/ is the output folder. README.md has the link and two animations made from the real website.
+- How we checked it: the main link gives 200 and /run.py, /config.json, /final/final-1.json and /.env give 404. A full puzzle was played on the live site at laptop size and two phone sizes with no console errors.
+- What I should learn from this: open the live link and test it. "Deployed" does not mean "works".
+- Git commit: feab7bb (vercel.json), README with the next commit
