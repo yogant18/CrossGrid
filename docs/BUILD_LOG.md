@@ -83,3 +83,39 @@ Old entries are never deleted. Mistakes get a correction entry.
 - How we checked it: searched all commits and trackable files for both values: 0 matches.
 - What I should learn from this: .env.example is public, .env is private.
 - Git commit: 75f39d4
+
+## [7] New master prompt and key safety hook
+- Date and time: 2026-12-31 16:08 +0530
+- Type: feature / design change
+- What we wanted: updated rules, and a commit check that blocks API keys.
+- What happened: the hook blocked our own first commit: "COMMIT BLOCKED - tests/test_secrets.py: looks like it contains an API key". The key was a made-up one in the test.
+- Root cause: the fake key was written as one full string, which matches the hook's pattern.
+- What we tried that did not work: nothing
+- What we changed: CLAUDE.md, common.py, hooks/, tests/test_secrets.py (fake keys are now built from pieces), .gitattributes
+- How we checked it: `python -m unittest tests.test_secrets` gave 4 tests OK. They try real commits with fake keys in a throwaway repo.
+- What I should learn from this: test a safety check by trying to break the rule.
+- Git commit: 49e6acb
+
+## [8] Network connection comes and goes
+- Date and time: 2026-12-31 16:08 +0530
+- Type: failure
+- What we wanted: count publishers with the news API.
+- What happened: "[WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions". It hit Python and curl, on every site we tried. It came back by itself after a few minutes, then happened again.
+- Root cause: not confirmed. The Windows Firewall rules we could see did not block Python.
+- What we tried that did not work: short retries
+- What we changed: nothing in the project yet. news.py and llm.py must wait, retry and save progress.
+- How we checked it: later runs of the same script finished.
+- What I should learn from this: a long run must survive a lost connection.
+- Git commit: no code change
+
+## [9] Publisher permission check
+- Date and time: 2026-12-31 16:08 +0530
+- Type: experiment
+- What we wanted: publishers with full text that do not ban AI use.
+- What happened: we checked 46 sites. 18 block at least one AI crawler in robots.txt and 3 could not be read. We read the terms of the other 25: 1 mentions AI training (crictracker.com) and 2 ban automated use (khelnow.com, odishatv.in). 5 have open licences, but those 5 have almost no sports or entertainment.
+- Root cause: not applicable
+- What we tried that did not work: open licences only, because they cannot fill the sports and entertainment topics.
+- What we changed: nothing yet. The list needs approval.
+- How we checked it: robots.txt read by a script, terms pages read one by one, and article counts from the API for the 5 training days only.
+- What I should learn from this: "does not ban AI" is not the same as "gives permission".
+- Git commit: (added with the next commit)

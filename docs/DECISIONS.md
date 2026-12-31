@@ -67,3 +67,24 @@ Status "proposed" means it is waiting for approval.
 - What would change it: running on a shared computer.
 
 Update to decisions 3 and 6: the plan was approved, so both are now accepted. Decision 4 is still open.
+
+## 10. News API: freenewsapi.ai instead of the Guardian (closes decision 4)
+- Status: accepted
+- Options: Guardian; freenewsapi.ai; Creative Commons sites only
+- Why: the Guardian's terms, section 6(g)(i)(C), ban using its content with AI to generate content. freenewsapi.ai is free, gives full text and dates, and its terms let us store and process the data.
+- Downside: articles arrive 24 hours late. It gives no licence to the article text, so each publisher's own rules still matter.
+- What would change it: a publisher or the API changing its terms.
+
+## 11. Two models: gemini-helium and gemini-3.5-flash-lite
+- Status: accepted. This changes decision 3.
+- Options: one model for everything; two models
+- Why: Helium allows only 20 requests a day, so it does two jobs: all clues in one request, and the learning step. Flash-Lite allows 500 a day, so it does the rest.
+- Downside: two models to track. We have not tested whether Helium writes better clues.
+- What would change it: new limits, or a test showing no benefit.
+
+## 12. No temperature setting
+- Status: accepted
+- Options: set a temperature; leave it out
+- Why: Google's docs say these models ignore temperature.
+- Downside: we cannot turn off randomness, so the same play can give different scores.
+- What would change it: a newer API version that supports it.
