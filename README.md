@@ -19,6 +19,10 @@ Target: each persona solves 5 or 6 of the 8 words.
 | Starting policy on the final days | `runs/compare/` |
 | All runs, choices and problems | `docs/` |
 
+## Website
+
+`python build_web.py` makes a static site in `web/`: play the 3 final crosswords, compare your score with the AI readers, and see how the creator learned. It needs no keys and no server. To open it: `python -m http.server -d web 8000`, then go to http://localhost:8000.
+
 ## Setup
 
 You need Python 3.10 or newer. There is nothing to install.

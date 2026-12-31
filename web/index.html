@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eight Down</title>
+<meta name="description" content="Three crosswords made from three real days of news. Eight words each. Can you beat the AI readers?">
+<meta name="theme-color" content="#EDEEEA">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/RobotoSerif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+<script src="data.js" defer></script>
+<script src="game.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="logo" href="#/">Eight Down</a>
+    <a href="#/" data-nav="home">Puzzles</a>
+    <a href="#/learned" data-nav="learned">How it learned</a>
+    <button id="theme" class="icon" aria-label="Switch between light and dark"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 2.500a8.500 8.500 0 0 1 0 17z" fill="currentColor"/></svg></button>
+  </nav>
+  <main id="app" tabindex="-1"><noscript>Eight Down needs JavaScript to run.</noscript></main>
+</div>
+<div id="say" class="hidden-text" aria-live="polite"></div>
+</body>
+</html>

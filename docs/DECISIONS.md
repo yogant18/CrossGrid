@@ -123,3 +123,24 @@ Update to decisions 3 and 6: the plan was approved, so both are now accepted. De
 - Why: the same request gives the same saved answer, so a restart costs less quota.
 - Downside: a restarted run is not a new random sample for steps that did not change.
 - What would change it: wanting to measure luck. The `tag` option in llm.py makes a separate play.
+
+## 18. The website is plain static files
+- Status: accepted
+- Options: React or Next.js; a Python server; plain HTML, CSS and JavaScript
+- Why: it is free to host, needs no server or install, and I can explain every file. Progress is saved in the browser.
+- Downside: progress does not move between devices, and there is no shared leaderboard.
+- What would change it: accounts or a new puzzle every day.
+
+## 19. Answers on the website are scrambled, not secret
+- Status: accepted
+- Options: plain answers in the file; scrambled answers; a server that checks each guess
+- Why: nobody sees an answer by accident, also not in the page source. It needs no server.
+- Downside: a person who reads the code can unscramble them. This is not security.
+- What would change it: prizes or a public ranking.
+
+## 20. A word counts as solved only without help
+- Status: accepted
+- Options: count every filled word; count only words without a hint or reveal
+- Why: the score is compared with the AI readers, and they get no help.
+- Downside: the race is still not equal. A person can fix letters, but the AI has one guess per word. The page says this.
+- What would change it: a "one guess per word" mode for people.

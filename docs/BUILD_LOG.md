@@ -183,3 +183,14 @@ Old entries are never deleted. Mistakes get a correction entry.
 - How we checked it: `python run.py compare`, and `python brief/check_puzzle.py` gave PASS for all 3 final files.
 - What I should learn from this: getting closer in training is not proof. A fair test on the same days can show the opposite.
 - Git commit: e1f3b05
+
+## [16] A website for the 3 final crosswords
+- Date and time: 2026-12-31 17:59 +0530
+- Type: feature
+- What we wanted: a real news game with 4 pages, no server and no cost.
+- What happened: `python build_web.py` reads final/, runs/train/ and runs/compare/ and writes a static site to web/. No agent code, prompt, config or result was changed.
+- Problems found in the browser: (a) after finishing, Pause was still visible. (b) On phones the number 0.333 was cut off, and our overflow test missed it because it compared with a width that had also grown. (c) On a 360x640 phone the keyboard was below the screen. (d) One browser test stopped with "Target page, context or browser has been closed". The cause is not known. The same test passed when run again.
+- What we changed: web_src/style.css and web_src/app.js. The overflow test now compares with the real screen width.
+- How we checked it: 74 Python tests pass (one of them runs the 7 game-rule tests in Node). In Chromium at 1280x860, 390x844 and 360x640 we typed or tapped a full puzzle, used hint, reveal, check and pause, reloaded, and watched the replay. No console errors. We did not test Safari, Firefox or a real phone.
+- What I should learn from this: look at the screenshots. A passing test can measure the wrong thing.
+- Git commit: added with the next commit
