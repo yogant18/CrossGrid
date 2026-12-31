@@ -14,3 +14,7 @@ data/
 
 # assignment PDF: not ours to publish
 brief/*.pdf
+
+# my own working notes
+CLAUDE.md
+PROMPTS.md

@@ -209,4 +209,11 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we wanted: the code on GitHub without a personal email address in the history.
 - What we changed: the author email of the 14 earlier commits. Files, dates and messages stayed the same, but every commit got a new hash, so the hashes in this log and in RUNS.md were updated. runs/train/run.json is a result file and was not edited: its "c6815ae" is now commit 4998c0e.
 - How we checked it: the files before and after are identical, and no real key is in the history.
+- Git commit: 1d3c847
+
+## [19] Working notes removed from the repo
+- Date and time: 2026-12-31 18:16 +0530
+- Type: change
+- What we changed: CLAUDE.md and PROMPTS.md (instructions for the coding assistant) are no longer in the repo. They stay on my computer, and older commits still contain them. The program does not use them.
+- How we checked it: no code reads these files.
 - Git commit: added with the next commit
