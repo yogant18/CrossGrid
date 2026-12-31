@@ -5,9 +5,9 @@ Scores are in this order: sports_fan, entertainment_fan, current_affairs_fan.
 
 | Run | Date | Git commit | News dates | Scores | Requests used | Why run or stopped |
 |---|---|---|---|---|---|---|
-| train | 2026-12-31 16:50 IST | 4998c0e | 2026-12-23 to 2026-12-27 | R1 8/8/8, R2 7/8/8, R3 4/3/2, R4 7/6/7, R5 5/4/4 | Flash-Lite 125, Helium 10 | The real training run. Finished all 5 rounds in one go. |
-| final | 2026-12-31 | 6c34404 | 2026-12-28 to 2026-12-30 | 7/6/5, 3/5/2, 7/6/6 | Flash-Lite 83, Helium 4 | Learned policy v5, frozen. These are the 3 puzzles to submit. |
-| compare | 2026-12-31 | 6c34404 | 2026-12-28 to 2026-12-30 | 7/6/6, 7/7/6, 6/5/6 | Flash-Lite 76, Helium 3 | Starting policy v0 on the same 3 days. |
+| train | 2026-12-31 16:50 IST | 3a3337c | 2026-12-23 to 2026-12-27 | R1 8/8/8, R2 7/8/8, R3 4/3/2, R4 7/6/7, R5 5/4/4 | Flash-Lite 125, Helium 10 | The real training run. Finished all 5 rounds in one go. |
+| final | 2026-12-31 | d3e55b4 | 2026-12-28 to 2026-12-30 | 7/6/5, 3/5/2, 7/6/6 | Flash-Lite 83, Helium 4 | Learned policy v5, frozen. These are the 3 puzzles to submit. |
+| compare | 2026-12-31 | d3e55b4 | 2026-12-28 to 2026-12-30 | 7/6/6, 7/7/6, 6/5/6 | Flash-Lite 76, Helium 3 | Starting policy v0 on the same 3 days. |
 
 Notes on the train run:
 - Average distance from 5-6: 2.0, 1.667, 2.0, 0.667, 0.667.
@@ -26,4 +26,4 @@ Notes on the final and compare runs:
 - Nothing was run again. The code, prompts and player hash were the same as in training.
 - Requests include 4 failed ones (error 503, service busy) that were retried.
 
-Note: commit hashes changed once, when the author email was changed before the first push. `runs/train/run.json` still shows the old hash `c6815ae`. That commit is now `4998c0e`, with the same files.
+Note: commit hashes changed twice: when the author email was changed, and when the commit messages were changed. `runs/train/run.json` still shows the old hash `c6815ae`. That commit is now `3a3337c`, with the same files.
