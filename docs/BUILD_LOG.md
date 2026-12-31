@@ -12,7 +12,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: .gitignore, .env.example, docs/, brief/
 - How we checked it: `python brief/check_puzzle.py brief/sample_puzzle.json` gave PASS
 - What I should learn from this: run the given checker first, so we know it works here before our own code exists.
-- Git commit: 5b879e0
+- Git commit: 3f3475a
 
 ## [2] Could not read the Guardian API docs and terms
 - Date and time: 2026-12-31 14:56 +0530
@@ -24,7 +24,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing. The news source stays undecided.
 - How we checked it: not checked. A person must read the official terms.
 - What I should learn from this: a free API key does not mean every use is allowed. Check the terms before building on a source.
-- Git commit: 5b879e0
+- Git commit: 3f3475a
 
 ## [3] Grid engine was too slow and often failed
 - Date and time: 2026-12-31 15:16 +0530
@@ -36,7 +36,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: grid.py, MAX_STEPS from 300 to 20, which took 0.017 seconds per valid grid. tests/test_grid.py now allows 50 restarts, because 5 random tries can fail by bad luck.
 - How we checked it: `python -m unittest discover tests` gave 19 tests OK. `python benchmark_grid.py` gave the table in entry 5.
 - What I should learn from this: with random search, giving up early and starting again can beat searching deeper.
-- Git commit: 75f39d4
+- Git commit: 49d8544
 
 ## [4] A test had the wrong position
 - Date and time: 2026-12-31 15:16 +0530
@@ -48,7 +48,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: tests/test_grid.py, moved the words up one row.
 - How we checked it: `python -m unittest discover tests` gave 19 tests OK.
 - What I should learn from this: when a test fails, the test itself can be the bug.
-- Git commit: 75f39d4
+- Git commit: 49d8544
 
 ## [5] Grid engine and validator
 - Date and time: 2026-12-31 15:16 +0530
@@ -70,7 +70,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: grid.py, benchmark_grid.py, tests/
 - How we checked it: 19 tests OK. Our checker and check_puzzle.py gave the same verdict on the sample, 8 hand-made broken grids and 1000 randomly changed grids.
 - What I should learn from this: more candidate words make the grid much easier to build.
-- Git commit: 75f39d4
+- Git commit: 49d8544
 
 ## [6] Real API keys were put in the template file
 - Date and time: 2026-12-31 15:16 +0530
@@ -82,7 +82,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: moved the file to .env (ignored by git), restored a blank .env.example with a clearer note.
 - How we checked it: searched all commits and trackable files for both values: 0 matches.
 - What I should learn from this: .env.example is public, .env is private.
-- Git commit: 75f39d4
+- Git commit: 49d8544
 
 ## [7] New master prompt and key safety hook
 - Date and time: 2026-12-31 16:08 +0530
@@ -94,7 +94,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: CLAUDE.md, common.py, hooks/, tests/test_secrets.py (fake keys are now built from pieces), .gitattributes
 - How we checked it: `python -m unittest tests.test_secrets` gave 4 tests OK. They try real commits with fake keys in a throwaway repo.
 - What I should learn from this: test a safety check by trying to break the rule.
-- Git commit: 49e6acb
+- Git commit: 260e9af
 
 ## [8] Network connection comes and goes
 - Date and time: 2026-12-31 16:08 +0530
@@ -118,14 +118,14 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing yet. The list needs approval.
 - How we checked it: robots.txt read by a script, terms pages read one by one, and article counts from the API for the 5 training days only.
 - What I should learn from this: "does not ban AI" is not the same as "gives permission".
-- Git commit: 9d2b9da
+- Git commit: e14e81a
 
 ## [10] Correction to entry 9
 - Date and time: 2026-12-31 16:08 +0530
 - Type: fix
 - What happened: entry 9 says we read the terms of all 25 remaining sites. That is wrong. We read 17. The other 8 had no terms page we could find or open, so they are not on the proposed list: easternmirrornagaland.com, indulgexpress.com, cinemaexpress.com, bollyspice.com, urbanasian.com, homegrown.co.in, si.com, oakpark.com.
 - What I should learn from this: count again before writing a number down.
-- Git commit: a1c6479
+- Git commit: c011f45
 
 ## [11] News, Gemini client, player, creator and learning loop
 - Date and time: 2026-12-31 16:43 +0530
@@ -137,7 +137,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: config.json, llm.py, news.py, player.py, game.py, creator.py, learner.py, run.py, policy_v0.json, tests/
 - How we checked it: `python -m unittest discover tests` gave "Ran 68 tests, OK". Real smoke test: one creator puzzle, never played, and one player game on the made-up sample puzzle (7 of 8 solved with no news).
 - What I should learn from this: a player with no news still solved 7 of 8 sample words, so easy general words make a puzzle too easy.
-- Git commit: c093620, and the next commit
+- Git commit: 4e71734, and the next commit
 
 ## [12] Too few candidate words, so the policy could not steer
 - Date and time: 2026-12-31 16:43 +0530
@@ -149,7 +149,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: creator.py now asks for 5 words from every article, some of them short. Code then picks about 40 words that fit the policy before it builds the grid.
 - How we checked it: 100 to 137 words on each training day. Easy settings gave 8 headline words, neutral 4 and hard 0, on all 5 days.
 - What I should learn from this: check that a setting really changes the result before trying to learn that setting.
-- Git commit: c6815ae
+- Git commit: 4998c0e
 
 ## [13] Smaller problems found while testing
 - Date and time: 2026-12-31 16:43 +0530
@@ -158,7 +158,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: run.py prints in UTF-8, news.py removes the site name, tests/test_agents.py
 - How we checked it: 68 tests pass and real headlines were read again.
 - What I should learn from this: real data shows problems that fake data does not.
-- Git commit: c6815ae
+- Git commit: 4998c0e
 
 ## [14] Real training run
 - Date and time: 2026-12-31 17:12 +0530
@@ -170,7 +170,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing. Results are in runs/train/.
 - How we checked it: `python run.py train` ended with exit code 0. The official checker runs on every puzzle.
 - What I should learn from this: changing three things at once makes it hard to know which one worked.
-- Git commit: cedd3a2
+- Git commit: 6c34404
 
 ## [15] The learned policy did worse than the starting policy
 - Date and time: 2026-12-31 17:36 +0530
@@ -182,7 +182,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing. All results are kept.
 - How we checked it: `python run.py compare`, and `python brief/check_puzzle.py` gave PASS for all 3 final files.
 - What I should learn from this: getting closer in training is not proof. A fair test on the same days can show the opposite.
-- Git commit: e1f3b05
+- Git commit: 9a0f950
 
 ## [16] A website for the 3 final crosswords
 - Date and time: 2026-12-31 17:59 +0530
@@ -193,7 +193,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: web_src/style.css and web_src/app.js. The overflow test now compares with the real screen width.
 - How we checked it: 74 Python tests pass (one of them runs the 7 game-rule tests in Node). In Chromium at 1280x860, 390x844 and 360x640 we typed or tapped a full puzzle, used hint, reveal, check and pause, reloaded, and watched the replay. No console errors. We did not test Safari, Firefox or a real phone.
 - What I should learn from this: look at the screenshots. A passing test can measure the wrong thing.
-- Git commit: a2c1b95
+- Git commit: c93edea
 
 ## [17] The project is now called CrossGrid
 - Date and time: 2026-12-31 18:06 +0530
@@ -201,4 +201,12 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we wanted: one name for the agent and the website. The first website name was "Eight Down".
 - What we changed: the name, icon and finish message on the website, and the titles of README.md and docs/ONE_PAGE_FACTS.md. The agent code was not touched, because its hash belongs to the finished runs.
 - How we checked it: all tests, and the phone-size browser test again.
+- Git commit: 374eef5
+
+## [18] First push to GitHub, with a private email
+- Date and time: 2026-12-31 18:11 +0530
+- Type: change
+- What we wanted: the code on GitHub without a personal email address in the history.
+- What we changed: the author email of the 14 earlier commits. Files, dates and messages stayed the same, but every commit got a new hash, so the hashes in this log and in RUNS.md were updated. runs/train/run.json is a result file and was not edited: its "c6815ae" is now commit 4998c0e.
+- How we checked it: the files before and after are identical, and no real key is in the history.
 - Git commit: added with the next commit
