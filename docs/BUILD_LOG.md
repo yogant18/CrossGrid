@@ -118,4 +118,11 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing yet. The list needs approval.
 - How we checked it: robots.txt read by a script, terms pages read one by one, and article counts from the API for the 5 training days only.
 - What I should learn from this: "does not ban AI" is not the same as "gives permission".
+- Git commit: 9d2b9da
+
+## [10] Correction to entry 9
+- Date and time: 2026-12-31 16:08 +0530
+- Type: fix
+- What happened: entry 9 says we read the terms of all 25 remaining sites. That is wrong. We read 17. The other 8 had no terms page we could find or open, so they are not on the proposed list: easternmirrornagaland.com, indulgexpress.com, cinemaexpress.com, bollyspice.com, urbanasian.com, homegrown.co.in, si.com, oakpark.com.
+- What I should learn from this: count again before writing a number down.
 - Git commit: (added with the next commit)
