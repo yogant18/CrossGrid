@@ -1,0 +1,93 @@
+{
+  "policy_version": 1,
+  "candidates": 137,
+  "crossings": 8,
+  "dropped": [
+    {
+      "answer": "SAYED",
+      "reason": "no clue passed the checks"
+    }
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "LAWSUIT",
+      "clue": "Legal challenge filed Tuesday seeking to block a deportation plan affecting over 4,000 Somali refugees",
+      "topic": "current_affairs",
+      "length": 7,
+      "in_headline": true,
+      "familiarity": 4,
+      "directness": 2
+    },
+    {
+      "id": "2D",
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her theatrical debut alongside him in King",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "3D",
+      "answer": "SAMAY",
+      "clue": "Comedian Raina, who joined Farah Khan and Tanmay Bhat on Karan Johar's couch",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "4A",
+      "answer": "SARMA",
+      "clue": "Assam Chief Minister Himanta Biswa ___, who announced relief cheques on Facebook",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "5D",
+      "answer": "LIBEL",
+      "clue": "Term El-Sayed used for a false Wall Street Journal social media post he wanted retracted",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "6A",
+      "answer": "VARMA",
+      "clue": "Tilak ___, batting on 28 off 18 deliveries at Barabati Stadium",
+      "topic": "sports",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "7D",
+      "answer": "MUAY",
+      "clue": "___ Thai, the sport in which Jake Peacock competes at ONE Championship",
+      "topic": "sports",
+      "length": 4,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "8A",
+      "answer": "BANNER",
+      "clue": "Production house term used in Bollywood for Aamir Khan's or Red Chillies' studio",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    }
+  ]
+}

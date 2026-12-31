@@ -1,0 +1,88 @@
+{
+  "policy_version": 4,
+  "candidates": 118,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "MANDHANA",
+      "clue": "Indian skipper who won the Benoni toss and holds fourth on the yearly T20I chart",
+      "topic": "sports",
+      "length": 8,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "2D",
+      "answer": "DUO",
+      "clue": "Musical pair crowned champions after reuniting on a singing show's finale stage",
+      "topic": "entertainment",
+      "length": 3,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 1
+    },
+    {
+      "id": "3A",
+      "answer": "FANDOM",
+      "clue": "Enthusiastic following that a former cricket captain distinguished from unacceptable highway harassment",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "4D",
+      "answer": "AASU",
+      "clue": "Assam student group whose office-bearers praised Hajo's grazing reserve clearing",
+      "topic": "current_affairs",
+      "length": 4,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "5D",
+      "answer": "RISHI",
+      "clue": "Given name of the singing show finalist paired with Anshika Chonkar",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 1
+    },
+    {
+      "id": "6D",
+      "answer": "SARMA",
+      "clue": "Assam chief minister questioning journalist credentials amid 20,000-25,000 digital news portals",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "7A",
+      "answer": "JUDICIARY",
+      "clue": "Branch of India's courts delivering 2026 rulings on rights and accountability",
+      "topic": "current_affairs",
+      "length": 9,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 2
+    },
+    {
+      "id": "8A",
+      "answer": "VAIBHAV",
+      "clue": "15-year-old batter who hammered 33 runs off one Pune over",
+      "topic": "sports",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    }
+  ]
+}

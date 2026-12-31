@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "B#W######",
+    "ODISHA###",
+    "O#K#####J",
+    "K#I#####A",
+    "I#MORAN#N",
+    "N#E#U###S",
+    "G#D#BINGE",
+    "##I#I###N",
+    "PLAYOFFS#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BOOKING",
+      "clue": "Advance ticket reservation pushing Mohanlal's Athimanoharam past ₹10 crore worldwide",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Advance Booking Day 1: Mohanlal's Film Crosses ₹10 Crore Worldwide",
+        "url": "https://www.filmibeat.com/malayalam/news/2026/athimanoharam-advance-booking-day-1-mohanlal-film-crosses-10-crore-worldwide-542083.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "WIKIMEDIA",
+      "clue": "Free photo-sharing Commons platform hosting volunteers' snapshots of Lagos sites",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+        "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ODISHA",
+      "clue": "Indian state hosting the second T20 International between India and Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Team India arrives in Odisha ahead of 2nd T20I at Barabati Stadium",
+        "url": "https://argusenglish.in/sports/team-india-arrives-in-odisha-ahead-of-2nd-t20i-at-barabati-stadium",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "JANSEN",
+      "clue": "South African all-rounder Marco who retired from the IPL to focus on country",
+      "topic": "sports",
+      "source": {
+        "title": "Marco Jansen Opens Up On IPL Retirement: 'I Don't Want To Be Seen As Someone That Just Played Leagues'",
+        "url": "https://www.mykhel.com/cricket/marco-jansen-opens-up-on-ipl-retirement-i-dont-want-to-be-seen-as-someone-that-just-played-league-462879.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "MORAN",
+      "clue": "Assam autonomous council with 73,498 eligible voters heading to polls January 9",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam: Moran, Matak Council Polls on January 9, Counting on January 11",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-matak-moran-council-election-schedule-12941548",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "RUBIO",
+      "clue": "US Secretary of State Marco who announced Friday's Somali refugee policy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lawsuit Targets Trump Administration’s ‘Racist’ Effort to Mass Deport Somali Refugees",
+        "url": "https://www.commondreams.org/news/somali-deportation-lawsuit-trump",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "BINGE",
+      "clue": "Marathon holiday session of watching new OTT shows like Harry Potter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas 2026 Week OTT Releases In India: 6 Shows And Films To Add To Your Watchlist",
+        "url": "https://www.pratidintime.com/entertainment/christmas-2026-week-ott-releases-in-india-6-shows-and-films-to-add-to-your-watchlist-12939199",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PLAYOFFS",
+      "clue": "Postseason stage awaiting the top four ISPL Season 4 cricket teams",
+      "topic": "sports",
+      "source": {
+        "title": "ISPL Season 4 Points Table: Full Standings, Results, Key Stats on December 23",
+        "url": "https://www.mykhel.com/cricket/ispl-season-4-points-table-full-standings-results-key-stats-on-december-23-462811.html",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "3A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "8A",
+          "guess": "PLAYOFFS"
+        },
+        {
+          "word": "1D",
+          "guess": "BOOKING"
+        },
+        {
+          "word": "5A",
+          "guess": "MORAN"
+        },
+        {
+          "word": "6D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "2D",
+          "guess": "WIKIMEDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "BINGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BINGE"
+        },
+        {
+          "word": "1D",
+          "guess": "BOOKING"
+        },
+        {
+          "word": "3A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "4D",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "5A",
+          "guess": "MORAN"
+        },
+        {
+          "word": "6D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "2D",
+          "guess": "WIKIMEDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "PLAYOFFS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MORAN"
+        },
+        {
+          "word": "6D",
+          "guess": "RUBIO"
+        },
+        {
+          "word": "3A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "1D",
+          "guess": "BOOKING"
+        },
+        {
+          "word": "4D",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "2D",
+          "guess": "WIKIMEDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "PLAYOFFS"
+        },
+        {
+          "word": "7A",
+          "guess": "BINGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

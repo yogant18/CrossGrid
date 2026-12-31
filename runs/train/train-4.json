@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##GRAZING",
+    "##R#####O",
+    "##O###S#V",
+    "##S#J#I#A",
+    "##SPINNER",
+    "####N#G#D",
+    "#PANDAL#H",
+    "####A#A#A",
+    "#CYCLE##N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GRAZING",
+      "clue": "Pasturing type of village land lacking protective posters in Assam",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We Evict on One Side, Encroachment Continues on the Other’: Assam CM Pulls Up Officials",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/we-evict-on-one-side-encroachment-continues-on-the-other-assam-cm-pulls-up-officials-12950389",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GROSS",
+      "clue": "Pre-deduction box office tally standing at ₹188.30 crore worldwide for King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection Day 2: Shah Rukh Khan's film misses ₹200 Cr worldwide mark",
+        "url": "https://argusenglish.in/entertainment/king-box-office-collection-day-2-shah-rukh-khans-film-misses-200-cr-worldwide-mark",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GOVARDHAN",
+      "clue": "Mathura site of a 21km trek begun on foot by Hema Malini",
+      "topic": "entertainment",
+      "source": {
+        "title": "ENT LIVE Updates (Dec 26): King Fails To Touch 100cr On Day 2; Hema Malini Starts 21Km Govardhan Parikrama",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/ent-live-updates-dec-26-king-fails-to-touch-100cr-day-2-hema-malini-starts-21km-govardhan-parikrama-542357.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "SINGLA",
+      "clue": "Surname of the builder behind Assam's delayed second Naranarayan bridge",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam: Delay, Quality Fears Cloud Second Naranarayan Setu",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-naranarayan-bridge-construction-delay-quality-row-12949965",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "JINDAL",
+      "clue": "Surname of the Delhi Capitals co-owner who discussed a return with Pant",
+      "topic": "sports",
+      "source": {
+        "title": "'No Bhaiya, Call Me Back To DC': Parth Jindal reveals How Rishabh Pant Pushed for Delhi Capitals Return",
+        "url": "https://www.mykhel.com/cricket/no-bhaiya-call-me-back-to-dc-parth-jindal-reveals-how-rishabh-pant-pushed-for-delhi-capitals-ret-463113.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SPINNER",
+      "clue": "Slow, turning bowler type played left-handed by hometown hero Bjorn Fortuin",
+      "topic": "sports",
+      "source": {
+        "title": "Bjorn Fortuin Opens Up on Paarl Royals Bond, Boland Park Memories and SA20 Final Ambitions",
+        "url": "https://www.mykhel.com/cricket/bjorn-fortuin-opens-up-on-paarl-royals-bond-boland-park-memories-and-sa20-final-ambitions-463107.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "PANDAL",
+      "clue": "Temporary festive marquee featured in a cut Durga Puja scene from King",
+      "topic": "entertainment",
+      "source": {
+        "title": "After Legal Notice, King’s ‘Durga’ Scene To Be Removed, Says Director Sidharth Anand",
+        "url": "https://www.pratidintime.com/national/after-legal-notice-kings-durga-scene-to-be-removed-says-director-sidharth-anand-12950542",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CYCLE",
+      "clue": "Multi-year ICC scheduling period from 2027 to 2031 targeted by Pakistan",
+      "topic": "sports",
+      "source": {
+        "title": "Pakistan pushes for Annual Tri-Series and Quadrangular Tournaments in Next ICC FTP as PCB wants Top Teams on Board",
+        "url": "https://www.mykhel.com/cricket/pakistan-pushes-for-annual-tri-series-and-quadrangular-tournaments-in-next-icc-ftp-as-pcb-wants-top-463139.html",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "JINDAL"
+        },
+        {
+          "word": "5A",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "7A",
+          "guess": "CYCLE"
+        },
+        {
+          "word": "1D",
+          "guess": "GROSS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVARDHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "GRAZING"
+        },
+        {
+          "word": "3D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6A",
+          "guess": "PANDAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GROSS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVARDHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "PANDAL"
+        },
+        {
+          "word": "7A",
+          "guess": "FTP"
+        },
+        {
+          "word": "4D",
+          "guess": "JINDAL"
+        },
+        {
+          "word": "3D",
+          "guess": "BRAHMA"
+        },
+        {
+          "word": "5A",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "1A",
+          "guess": "GRAZING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "JINDAL"
+        },
+        {
+          "word": "3D",
+          "guess": "SINGLA"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVARDHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "GRAZING"
+        },
+        {
+          "word": "7A",
+          "guess": "FTPOL"
+        },
+        {
+          "word": "1D",
+          "guess": "GROSS"
+        },
+        {
+          "word": "5A",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "6A",
+          "guess": "PANDAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

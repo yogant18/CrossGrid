@@ -149,7 +149,7 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: creator.py now asks for 5 words from every article, some of them short. Code then picks about 40 words that fit the policy before it builds the grid.
 - How we checked it: 100 to 137 words on each training day. Easy settings gave 8 headline words, neutral 4 and hard 0, on all 5 days.
 - What I should learn from this: check that a setting really changes the result before trying to learn that setting.
-- Git commit: (added with the next commit)
+- Git commit: c6815ae
 
 ## [13] Smaller problems found while testing
 - Date and time: 2026-12-31 16:43 +0530
@@ -158,4 +158,16 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: run.py prints in UTF-8, news.py removes the site name, tests/test_agents.py
 - How we checked it: 68 tests pass and real headlines were read again.
 - What I should learn from this: real data shows problems that fake data does not.
+- Git commit: c6815ae
+
+## [14] Real training run
+- Date and time: 2026-12-31 17:12 +0530
+- Type: experiment
+- What we wanted: scores that move into 5-6 over 5 rounds.
+- What happened: the average distance went 2.0, 1.667, 2.0, 0.667, 0.667. Round 3 was a clear overshoot: 4/3/2.
+- Root cause of round 3: three changes at the same time (fewer headline words, less familiar words, and no fill-in-the-blank clues). 7 of the 8 answers became people's names. We cannot say how much each change caused.
+- What we tried that did not work: nothing was changed during the run.
+- What we changed: nothing. Results are in runs/train/.
+- How we checked it: `python run.py train` ended with exit code 0. The official checker runs on every puzzle.
+- What I should learn from this: changing three things at once makes it hard to know which one worked.
 - Git commit: (added with the next commit)

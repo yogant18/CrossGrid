@@ -1,0 +1,88 @@
+{
+  "policy_version": 0,
+  "candidates": 100,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1D",
+      "answer": "BOOKING",
+      "clue": "Advance ticket reservation pushing Mohanlal's Athimanoharam past ₹10 crore worldwide",
+      "topic": "entertainment",
+      "length": 7,
+      "in_headline": true,
+      "familiarity": 4,
+      "directness": 3
+    },
+    {
+      "id": "2D",
+      "answer": "WIKIMEDIA",
+      "clue": "Free photo-sharing Commons platform hosting volunteers' snapshots of Lagos sites",
+      "topic": "current_affairs",
+      "length": 9,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "3A",
+      "answer": "ODISHA",
+      "clue": "Indian state hosting the second T20 International between India and Sri Lanka",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "4D",
+      "answer": "JANSEN",
+      "clue": "South African all-rounder Marco who retired from the IPL to focus on country",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "5A",
+      "answer": "MORAN",
+      "clue": "Assam autonomous council with 73,498 eligible voters heading to polls January 9",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 3
+    },
+    {
+      "id": "6D",
+      "answer": "RUBIO",
+      "clue": "US Secretary of State Marco who announced Friday's Somali refugee policy",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "7A",
+      "answer": "BINGE",
+      "clue": "Marathon holiday session of watching new OTT shows like Harry Potter",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "8A",
+      "answer": "PLAYOFFS",
+      "clue": "Postseason stage awaiting the top four ISPL Season 4 cricket teams",
+      "topic": "sports",
+      "length": 8,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    }
+  ]
+}

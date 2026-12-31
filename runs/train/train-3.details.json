@@ -1,0 +1,88 @@
+{
+  "policy_version": 2,
+  "candidates": 124,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "LACHIT",
+      "clue": "First name of the 1671 Ahom commander honoured with a Neemuch statue",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "2D",
+      "answer": "AHLAWAT",
+      "clue": "Surname of a supporting actor in Shah Rukh Khan's Christmas thriller King",
+      "topic": "entertainment",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "3A",
+      "answer": "BOLAND",
+      "clue": "Surname of the pacer joined by Cummins and Hazlewood for the Melbourne Test",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "4D",
+      "answer": "NADER",
+      "clue": "Family name of the UC Berkeley anthropology professor who created Anthropology 139",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "5D",
+      "answer": "SUJEET",
+      "clue": "First name of the Indian wrestler who enjoyed a seven-title season in 2026",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "6A",
+      "answer": "CHIA",
+      "clue": "Surname of the 52-year-old lead actress in the C-drama Purple Dahlia",
+      "topic": "entertainment",
+      "length": 4,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "7A",
+      "answer": "TORRES",
+      "clue": "Surname of the Spanish substitute who scored in minute 106 of the World Cup final",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "8A",
+      "answer": "DRAGNET",
+      "clue": "Sweeping enforcement operation in which Americans were allegedly caught",
+      "topic": "current_affairs",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    }
+  ]
+}

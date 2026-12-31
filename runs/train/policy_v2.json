@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "topic_mix": {
+    "sports": 0.3333,
+    "entertainment": 0.3333,
+    "current_affairs": 0.3333
+  },
+  "clue_directness": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2
+  },
+  "headline_share": 0.25,
+  "familiarity": 2,
+  "max_length": 9,
+  "target_crossings": 8,
+  "lessons": [
+    "Avoid fill-in-the-blank clues and never include the rest of a person's name or a fixed phrase in the clue."
+  ]
+}

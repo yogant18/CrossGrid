@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#LAWSUIT#",
+    "####U####",
+    "#S##H####",
+    "SARMA####",
+    "#M##N#L##",
+    "VARMA#I##",
+    "#Y#U##B##",
+    "##BANNER#",
+    "###Y##L##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "LAWSUIT",
+      "clue": "Legal challenge filed Tuesday seeking to block a deportation plan affecting over 4,000 Somali refugees",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lawsuit Challenges Rule Stripping Critical Tax Refunds from Immigrant Families",
+        "url": "https://www.commondreams.org/newswire/lawsuit-challenges-rule-stripping-critical-tax-refunds-from-immigrant-families",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh Khan's daughter, making her theatrical debut alongside him in King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 1 (Early Update): SRK's Film Inches Close To 50Cr; Did It Beat Jawan Footfalls?",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-box-office-collection-day-1-early-update-srks-film-inches-close-to-50cr-did-it-beat-jawan-542249.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SAMAY",
+      "clue": "Comedian Raina, who joined Farah Khan and Tanmay Bhat on Karan Johar's couch",
+      "topic": "entertainment",
+      "source": {
+        "title": "Is Samay Raina dating Medha Shankr? Comedian breaks silence on Karan Johar's show",
+        "url": "https://argusenglish.in/entertainment/is-samay-raina-dating-medha-shankr-comedian-breaks-silence-on-karan-johars-show",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SARMA",
+      "clue": "Assam Chief Minister Himanta Biswa ___, who announced relief cheques on Facebook",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam: Govt To Issue Relief Cheques To Flood Victims Facing IPPB Payment Issues",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/assam-govt-to-issue-relief-cheques-to-flood-victims-facing-ippb-payment-issues-12945563",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "LIBEL",
+      "clue": "Term El-Sayed used for a false Wall Street Journal social media post he wanted retracted",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘This Is Libel. It Should Be Retracted Immediately’: El-Sayed Hits Back at Wall Street Journal Op-Ed",
+        "url": "https://www.commondreams.org/news/el-sayed-wall-street-journal",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "VARMA",
+      "clue": "Tilak ___, batting on 28 off 18 deliveries at Barabati Stadium",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL live update: What is par score at Barabati Stadium as India lose three early wickets?",
+        "url": "https://argusenglish.in/sports/ind-vs-sl-live-update-what-is-par-score-at-barabati-stadium-as-india-lose-three-early-wickets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "MUAY",
+      "clue": "___ Thai, the sport in which Jake Peacock competes at ONE Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Peacock Returns To ONE Championship After Four-Fight Stoppage Streak",
+        "url": "https://www.mykhel.com/more-sports/jake-peacock-returns-to-one-championship-after-four-fight-stoppage-streak-462937.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "BANNER",
+      "clue": "Production house term used in Bollywood for Aamir Khan's or Red Chillies' studio",
+      "topic": "entertainment",
+      "source": {
+        "title": "Stars Who Turned Producers and Backed Hits",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/bollywood-actors-turned-film-producers-hits-542213.html",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "3D",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "SARMA"
+        },
+        {
+          "word": "7D",
+          "guess": "MUAY"
+        },
+        {
+          "word": "8A",
+          "guess": "BANKSY"
+        },
+        {
+          "word": "1A",
+          "guess": "LAWSUIT"
+        },
+        {
+          "word": "5D",
+          "guess": "LIBEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "4A",
+          "guess": "SARMA"
+        },
+        {
+          "word": "6A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "8A",
+          "guess": "BANNER"
+        },
+        {
+          "word": "7D",
+          "guess": "MUAY"
+        },
+        {
+          "word": "1A",
+          "guess": "LAWSUIT"
+        },
+        {
+          "word": "5D",
+          "guess": "LIBEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "4A",
+          "guess": "SARMA"
+        },
+        {
+          "word": "5D",
+          "guess": "LIBEL"
+        },
+        {
+          "word": "2D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1A",
+          "guess": "LAWSUIT"
+        },
+        {
+          "word": "7D",
+          "guess": "MUAY"
+        },
+        {
+          "word": "6A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "8A",
+          "guess": "BANNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

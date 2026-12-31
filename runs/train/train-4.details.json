@@ -1,0 +1,88 @@
+{
+  "policy_version": 3,
+  "candidates": 125,
+  "crossings": 9,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "GRAZING",
+      "clue": "Pasturing type of village land lacking protective posters in Assam",
+      "topic": "current_affairs",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "1D",
+      "answer": "GROSS",
+      "clue": "Pre-deduction box office tally standing at ₹188.30 crore worldwide for King",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "2D",
+      "answer": "GOVARDHAN",
+      "clue": "Mathura site of a 21km trek begun on foot by Hema Malini",
+      "topic": "entertainment",
+      "length": 9,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "3D",
+      "answer": "SINGLA",
+      "clue": "Surname of the builder behind Assam's delayed second Naranarayan bridge",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "4D",
+      "answer": "JINDAL",
+      "clue": "Surname of the Delhi Capitals co-owner who discussed a return with Pant",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "5A",
+      "answer": "SPINNER",
+      "clue": "Slow, turning bowler type played left-handed by hometown hero Bjorn Fortuin",
+      "topic": "sports",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 2
+    },
+    {
+      "id": "6A",
+      "answer": "PANDAL",
+      "clue": "Temporary festive marquee featured in a cut Durga Puja scene from King",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "7A",
+      "answer": "CYCLE",
+      "clue": "Multi-year ICC scheduling period from 2027 to 2031 targeted by Pakistan",
+      "topic": "sports",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 2
+    }
+  ]
+}

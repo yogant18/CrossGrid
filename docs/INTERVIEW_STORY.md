@@ -8,12 +8,21 @@ Only true things go here. "Solved" means built and tested.
 |---|---|---|---|
 | 1 | The Guardian's terms ban our AI use | Changed the news source before building the news part | Solved: news works for 5 real days |
 | 2 | The first plan had a $10 API budget and I wanted $0 | Moved to Gemini's free tier | Solved: real calls work on the free tier limits |
-| 3 | Helium allows only 20 requests a day | Split the work between two models | Built and tested. The real training run is still to come |
+| 3 | Helium allows only 20 requests a day | Split the work between two models | Solved: training used 10 Helium and 125 Flash-Lite requests |
 | 4 | Free news arrives 24 hours late, which affects the last puzzle | The program warns when a day is incomplete | Built and tested. The last day will still be partly missing if we submit the same day |
 | 5 | Keys could reach GitHub by mistake | Keys stay in `.env`, and a hook blocks commits that contain keys | Solved: tested with fake keys |
 | 6 | The first grid search was too slow | Give up early and restart, instead of searching deeper | Solved: tested on 300 word lists |
 | 7 | Many news sites block AI crawlers | Checked robots.txt and terms for each site | Solved: nine publishers approved |
 | 8 | The creator found too few words, so easy and hard settings made the same puzzle | Ask for 5 words from each article, then let code choose with the policy | Solved: checked on 5 real days |
+
+## What happened in training
+
+- Average distance from the 5-6 target: 2.0, 1.667, 2.0, 0.667, 0.667.
+- Rounds 1 and 2 were too easy. Even off-topic personas solved almost everything.
+- Round 3 was too hard. The creator made three changes at once and got 7 names out of 8 answers.
+- Then it reversed the word familiarity, kept the useful lesson, and rounds 4 and 5 were closer.
+- Only 2 of 15 scores were inside 5-6, and 5 of 12 predictions came true.
+- *Is it learning?* "It moved closer, but each round had different news, so training alone cannot prove it. The comparison on the 3 final days is the better test, and it is still small."
 
 ## Why each model and tool
 

@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##LACHIT#",
+    "###H#####",
+    "#BOLAND##",
+    "###A#A#S#",
+    "###W#D#U#",
+    "CHIA#E#J#",
+    "###TORRES",
+    "#######E#",
+    "#DRAGNET#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "LACHIT",
+      "clue": "First name of the 1671 Ahom commander honoured with a Neemuch statue",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amit Shah Renames CRPF Neemuch Centre After Lachit Borphukan, Unveils Statue",
+        "url": "https://www.pratidintime.com/national/amit-shah-renames-crpf-neemuch-centre-after-lachit-borphukan-unveils-statue-12947937",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "AHLAWAT",
+      "clue": "Surname of a supporting actor in Shah Rukh Khan's Christmas thriller King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 2 (Mrng Trend): SRK's Film Sees Dip On Christmas; Will It Touch 100cr Today?",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-box-office-collection-day-2-mrng-trend-srks-film-sees-dip-on-christmas-will-it-touch-100cr-542301.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BOLAND",
+      "clue": "Surname of the pacer joined by Cummins and Hazlewood for the Melbourne Test",
+      "topic": "sports",
+      "source": {
+        "title": "AUS vs NZ Boxing Day Test: Australia Make 4 Changes in Squad As Starc Sits On the Sideline",
+        "url": "https://www.mykhel.com/cricket/aus-vs-nz-boxing-day-test-australia-make-4-changes-in-squad-as-starc-sits-on-the-sideline-463021.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "NADER",
+      "clue": "Family name of the UC Berkeley anthropology professor who created Anthropology 139",
+      "topic": "entertainment",
+      "source": {
+        "title": "Books by the Nader Family to Empower You This Holiday Season",
+        "url": "https://www.commondreams.org/opinion/holiday-books-nader-family",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "SUJEET",
+      "clue": "First name of the Indian wrestler who enjoyed a seven-title season in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Manisha Bhanwala becomes India's first woman world champion in wrestling",
+        "url": "https://argusenglish.in/sports/manisha-bhanwala-becomes-indias-first-woman-world-champion-in-wrestling",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CHIA",
+      "clue": "Surname of the 52-year-old lead actress in the C-drama Purple Dahlia",
+      "topic": "entertainment",
+      "source": {
+        "title": "Purple Dahlia Episode 4 Release Timings: Only 1 NEW Ep Today? When & Where To Watch?",
+        "url": "https://www.filmibeat.com/ott/purple-dahlia-episode-4-release-timings-dailymotion-netflix-chen-jingke-alyssa-chia-cdrama-new-ep-542187.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "TORRES",
+      "clue": "Surname of the Spanish substitute who scored in minute 106 of the World Cup final",
+      "topic": "sports",
+      "source": {
+        "title": "FIFA World Cup 2026: Five Defining Moments From Football's Biggest Edition",
+        "url": "https://www.mykhel.com/football/fifa-world-cup-2026-five-defining-moments-from-footballs-biggest-edition-463053.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DRAGNET",
+      "clue": "Sweeping enforcement operation in which Americans were allegedly caught",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+        "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BOLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "SUJEET"
+        },
+        {
+          "word": "7A",
+          "guess": "TORRES"
+        },
+        {
+          "word": "1A",
+          "guess": "LACHIT"
+        },
+        {
+          "word": "2D",
+          "guess": "ABHIJEET"
+        },
+        {
+          "word": "4D",
+          "guess": "NADIR"
+        },
+        {
+          "word": "8A",
+          "guess": "OPERATION"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LACHIT"
+        },
+        {
+          "word": "4D",
+          "guess": "NADER"
+        },
+        {
+          "word": "6A",
+          "guess": "CHIA"
+        },
+        {
+          "word": "2D",
+          "guess": "AHLAVAT"
+        },
+        {
+          "word": "3A",
+          "guess": "STARC"
+        },
+        {
+          "word": "7A",
+          "guess": "MORATA"
+        },
+        {
+          "word": "8A",
+          "guess": "OPERATION"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LACHIT"
+        },
+        {
+          "word": "8A",
+          "guess": "DRAGNET"
+        },
+        {
+          "word": "3A",
+          "guess": "STARC"
+        },
+        {
+          "word": "7A",
+          "guess": "OLMO"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}
