@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "T#####W##",
+    "R#####I##",
+    "ALBUM#C##",
+    "I#U#E#K#M",
+    "L#D#D#E#E",
+    "E#G#ACTOR",
+    "R#E#L###G",
+    "##T#####E",
+    "###SINGER"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "TRAILER",
+      "clue": "Two-minute preview that broke a one-day viewing record",
+      "topic": "entertainment",
+      "source": {
+        "title": "Space drama trailer breaks one-day viewing record",
+        "url": "https://example.com/news/space-drama-trailer-breaks-one-day-viewing-record",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "WICKET",
+      "clue": "It fell on the last ball to seal a one-run win",
+      "topic": "sports",
+      "source": {
+        "title": "Last-ball wicket seals one-run win",
+        "url": "https://example.com/news/last-ball-wicket-seals-one-run-win",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ALBUM",
+      "clue": "Surprise midnight release with 11 new songs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Band drops surprise 11-song album at midnight",
+        "url": "https://example.com/news/band-drops-surprise-11-song-album-at-midnight",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BUDGET",
+      "clue": "Annual spending plan that raised school funding",
+      "topic": "current_affairs",
+      "source": {
+        "title": "City budget raises school funding",
+        "url": "https://example.com/news/city-budget-raises-school-funding",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "MEDAL",
+      "clue": "A teenage sprinter won her first one",
+      "topic": "sports",
+      "source": {
+        "title": "Teenage sprinter wins first medal",
+        "url": "https://example.com/news/teenage-sprinter-wins-first-medal",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "MERGER",
+      "clue": "Deal turning two rival airlines into one",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rival airlines agree merger",
+        "url": "https://example.com/news/rival-airlines-agree-merger",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "ACTOR",
+      "clue": "Performer making his directing debut",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor to make directing debut",
+        "url": "https://example.com/news/actor-to-make-directing-debut",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SINGER",
+      "clue": "Performer who added five extra tour dates",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer adds five tour dates after sell-out",
+        "url": "https://example.com/news/singer-adds-five-tour-dates-after-sell-out",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "WICKET"
+        },
+        {
+          "word": "5D",
+          "guess": "MEDAL"
+        },
+        {
+          "word": "1D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "3A",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "3A",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "7A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "8A",
+          "guess": "SINGER"
+        },
+        {
+          "word": "2D",
+          "guess": "WICKET"
+        },
+        {
+          "word": "5D",
+          "guess": "MEDAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "6D",
+          "guess": "MERGER"
+        },
+        {
+          "word": "2D",
+          "guess": "WICKET"
+        },
+        {
+          "word": "5D",
+          "guess": "MEDAL"
+        },
+        {
+          "word": "1D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

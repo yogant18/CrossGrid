@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# full article text and raw LLM responses (may contain copyrighted news text)
+data/news/
+data/cache/
+
+# assignment PDF: not ours to publish
+brief/*.pdf
