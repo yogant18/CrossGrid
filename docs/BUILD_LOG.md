@@ -170,4 +170,16 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: nothing. Results are in runs/train/.
 - How we checked it: `python run.py train` ended with exit code 0. The official checker runs on every puzzle.
 - What I should learn from this: changing three things at once makes it hard to know which one worked.
+- Git commit: cedd3a2
+
+## [15] The learned policy did worse than the starting policy
+- Date and time: 2026-12-31 17:36 +0530
+- Type: experiment
+- What we wanted: proof on 3 unseen days that the learned policy is better.
+- What happened: average distance from 5-6 was 0.778 for the learned policy and 0.333 for the starting policy. The second final day was the main problem: 3/5/2.
+- Root cause: not confirmed. What we can see: 7 of the 8 answers in that puzzle were names of people, places or products, although one learned lesson says to prefer general terms. The lessons only reach the clue writer. They do not reach the step that chooses the words. Also, the starting policy scored 8/8/8 on the first training day but 7/6/6, 7/7/6 and 6/5/6 on the final days, so the news of the day moves the scores a lot. The creator may have reacted to one easy day.
+- What we tried that did not work: nothing was run again.
+- What we changed: nothing. All results are kept.
+- How we checked it: `python run.py compare`, and `python brief/check_puzzle.py` gave PASS for all 3 final files.
+- What I should learn from this: getting closer in training is not proof. A fair test on the same days can show the opposite.
 - Git commit: (added with the next commit)

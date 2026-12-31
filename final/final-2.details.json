@@ -1,0 +1,88 @@
+{
+  "policy_version": 5,
+  "candidates": 124,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "JOHAR",
+      "clue": "Surname of the Bollywood chat show host whose final season shelved one star's episode",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 1
+    },
+    {
+      "id": "1D",
+      "answer": "JEMIMAH",
+      "clue": "First name of an Indian women's cricketer entering the ODI top 20 after unbeaten stays",
+      "topic": "sports",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "2D",
+      "answer": "BERTH",
+      "clue": "Ship's docking spot planned for Odisha coal transport in a ten-million-tonne deal",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "3D",
+      "answer": "DEVI",
+      "clue": "Surname of India's Women and Child Development minister who felicitated Deepa Malik",
+      "topic": "sports",
+      "length": 4,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "4A",
+      "answer": "WEBKIT",
+      "clue": "Apple software component flagged for inadequate state management in a cybersecurity alert",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "5D",
+      "answer": "KISHAN",
+      "clue": "Surname of India's top men's all-format run-scorer in 2026 with 1,695 runs",
+      "topic": "sports",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    },
+    {
+      "id": "6A",
+      "answer": "HAWKINS",
+      "clue": "Fictional town whose five-season saga gets a 1950s live-action prequel on Netflix",
+      "topic": "entertainment",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 1
+    },
+    {
+      "id": "7A",
+      "answer": "SANGAM",
+      "clue": "First part of a Seoul neighborhood hosting the 26th MBC television awards gala",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 1
+    }
+  ]
+}

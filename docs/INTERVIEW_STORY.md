@@ -9,7 +9,7 @@ Only true things go here. "Solved" means built and tested.
 | 1 | The Guardian's terms ban our AI use | Changed the news source before building the news part | Solved: news works for 5 real days |
 | 2 | The first plan had a $10 API budget and I wanted $0 | Moved to Gemini's free tier | Solved: real calls work on the free tier limits |
 | 3 | Helium allows only 20 requests a day | Split the work between two models | Solved: training used 10 Helium and 125 Flash-Lite requests |
-| 4 | Free news arrives 24 hours late, which affects the last puzzle | The program warns when a day is incomplete | Built and tested. The last day will still be partly missing if we submit the same day |
+| 4 | Free news arrives 24 hours late, which affects the last puzzle | The program warns when a day is incomplete | Solved: the warning appeared for 30 December, and the puzzle was still made. Its last hours of news are missing |
 | 5 | Keys could reach GitHub by mistake | Keys stay in `.env`, and a hook blocks commits that contain keys | Solved: tested with fake keys |
 | 6 | The first grid search was too slow | Give up early and restart, instead of searching deeper | Solved: tested on 300 word lists |
 | 7 | Many news sites block AI crawlers | Checked robots.txt and terms for each site | Solved: nine publishers approved |
@@ -23,6 +23,15 @@ Only true things go here. "Solved" means built and tested.
 - Then it reversed the word familiarity, kept the useful lesson, and rounds 4 and 5 were closer.
 - Only 2 of 15 scores were inside 5-6, and 5 of 12 predictions came true.
 - *Is it learning?* "It moved closer, but each round had different news, so training alone cannot prove it. The comparison on the 3 final days is the better test, and it is still small."
+
+## What happened on the 3 unseen days
+
+- Learned policy: average distance 0.778. Starting policy: 0.333. The learned policy did worse.
+- Most of the difference came from 29 December, where the scores were 3/5/2.
+- 7 of the 8 answers in that puzzle were names. The creator had learned "prefer general terms", but that lesson only reaches the clue writer, not the word chooser. That is a design weakness. We have not proved it is the cause.
+- *Did it improve?* "In training it moved closer. In the fair test it did not. I kept that result, and I can explain what I would change."
+- *Why not run it again?* "Choosing the best of several runs would make the result look better than it is."
+- *What would you change first?* "Send the lessons to the word-choosing step, and change one setting at a time."
 
 ## Why each model and tool
 

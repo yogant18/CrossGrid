@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##D##T###",
+    "#DAHLIA##",
+    "##D##M##S",
+    "SCANNER#H",
+    "Q####P##I",
+    "U####I##S",
+    "A##BREACH",
+    "D####C##U",
+    "#EXILE###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DADA",
+      "clue": "Nandamuri Balakrishna's Telugu film that crossed ₹35 crore worldwide",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dada Box Office Collection Day 4: Nandamuri Balakrishna's Film Crosses ₹35 Crore Worldwide",
+        "url": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-4-nandamuri-balakrishna-film-crosses-35-crore-worldwide-542477.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "TIMEPIECE",
+      "clue": "Luxury wrist accessory worn by both Hardik Pandya and Rao Inderjeet Singh Yadav",
+      "topic": "entertainment",
+      "source": {
+        "title": "After Hardik Pandya, Rao Inderjeet Singh Yadav Shares Jacob & Co. Epic X Sport Rudra Edition Watch Moment",
+        "url": "https://www.filmibeat.com/promotions/rao-inderjeet-singh-yadav-jacob-co-epic-x-sport-rudra-edition-watch-012-542503.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "DAHLIA",
+      "clue": "Purple ___, Chinese drama starring Chen Jingke and Alyssa Chia",
+      "topic": "entertainment",
+      "source": {
+        "title": "Purple Dahlia Episode 7 Release Timings TODAY: Qiu Yue's Secrets EXPOSED; Li Hua To BREAK UP With Him?",
+        "url": "https://www.filmibeat.com/ott/purple-dahlia-episode-7-release-timings-dailymotion-netflix-chen-jingke-alyssa-chia-cdrama-new-ep-542441.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SHISHU",
+      "clue": "___ Mitra, Assam Police child-protection award given to 49 officers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Child Protection First Priority': DGP as Assam Police Awards 49 Shishu Mitras",
+        "url": "https://www.pratidintime.com/guwahati-news-breaking-latest/assam-police-honours-officers-child-protection-work-12957778",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SCANNER",
+      "clue": "NADA came under this after limited presence at Bhubaneswar's university athletics meet",
+      "topic": "sports",
+      "source": {
+        "title": "Syringes Found In Washrooms, NADA Under Scanner Over Limited Presence at All India Inter-University Athletics Championships",
+        "url": "https://www.mykhel.com/more-sports/syringes-found-in-washrooms-nada-under-scanner-over-limited-presence-at-all-india-inter-university-463285.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SQUAD",
+      "clue": "Lineup of 20 players that Vedanta Kalinga Lancers assembled for title defence",
+      "topic": "sports",
+      "source": {
+        "title": "HIL 2026-27: Vedanta Kalinga Lancers Retain 15 Players, Add Five New Signings Ahead of Title Defence",
+        "url": "https://www.mykhel.com/hockey/hil-2026-27-vedanta-kalinga-lancers-retain-15-players-add-five-new-signings-ahead-of-title-defence-463237.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "BREACH",
+      "clue": "Axis Bank says its December incident is not yet a confirmed data ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Axis Bank incident: Six ways to protect your bank account amid rising cyber threats",
+        "url": "https://argusenglish.in/business/axis-bank-incident-six-ways-to-protect-your-bank-account-amid-rising-cyber-threats",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "EXILE",
+      "clue": "Sheikh Hasina spent more than two years in this inside India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina’s Return Puts Assam CM’s ‘Don’t Improve Ties’ Remark Back in Focus",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/sheikh-hasinas-return-puts-assam-cms-dont-improve-ties-remark-back-in-focus-12956046",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SCANNER"
+        },
+        {
+          "word": "1D",
+          "guess": "DADA"
+        },
+        {
+          "word": "5D",
+          "guess": "SQUAD"
+        },
+        {
+          "word": "3A",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHISHU"
+        },
+        {
+          "word": "2D",
+          "guess": "JACOBCOEX"
+        },
+        {
+          "word": "6A",
+          "guess": "BREACH"
+        },
+        {
+          "word": "7A",
+          "guess": "EXILE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DADA"
+        },
+        {
+          "word": "3A",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHISHU"
+        },
+        {
+          "word": "2D",
+          "guess": "JACOBANDCO"
+        },
+        {
+          "word": "5A",
+          "guess": "SCANNER"
+        },
+        {
+          "word": "5D",
+          "guess": "SQUADS"
+        },
+        {
+          "word": "6A",
+          "guess": "BREACH"
+        },
+        {
+          "word": "7A",
+          "guess": "EXILE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "EXILE"
+        },
+        {
+          "word": "4D",
+          "guess": "SISHU"
+        },
+        {
+          "word": "6A",
+          "guess": "BREACH"
+        },
+        {
+          "word": "1D",
+          "guess": "DADA"
+        },
+        {
+          "word": "2D",
+          "guess": "WATCH"
+        },
+        {
+          "word": "3A",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "5D",
+          "guess": "SQUAD"
+        },
+        {
+          "word": "5A",
+          "guess": "SCANNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

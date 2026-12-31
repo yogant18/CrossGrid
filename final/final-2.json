@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#JOHAR##B",
+    "#E######E",
+    "#M##D###R",
+    "#I#WEBKIT",
+    "#M##V#I#H",
+    "HAWKINS##",
+    "#H####H##",
+    "##SANGAM#",
+    "######N##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "JOHAR",
+      "clue": "Surname of the Bollywood chat show host whose final season shelved one star's episode",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee With Karan S9: Here's Why Alia Bhatt's KWK Episode Is Sheleved And The Reason Is Surprising",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/koffee-with-karan-s9-heres-why-alia-bhatts-kwk-episode-is-sheleved-and-the-reason-is-surprising-542645.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "JEMIMAH",
+      "clue": "First name of an Indian women's cricketer entering the ODI top 20 after unbeaten stays",
+      "topic": "sports",
+      "source": {
+        "title": "ICC Rankings: Smriti Mandhana Opens 31-Point ODI Lead; Shafali Verma Closes in on T20I No. 1 Position",
+        "url": "https://www.mykhel.com/cricket/icc-rankings-smriti-mandhana-opens-31-point-odi-lead-shafali-verma-closes-in-on-t20i-no-1-positio-463365.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BERTH",
+      "clue": "Ship's docking spot planned for Odisha coal transport in a ten-million-tonne deal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Odisha: NLCIL signs MoU with Paradip Port Authority for 10 MTPA captive coal berth",
+        "url": "https://argusenglish.in/odisha/odisha-nlcil-signs-mou-with-paradip-port-authority-for-10-mtpa-captive-coal-berth",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "DEVI",
+      "clue": "Surname of India's Women and Child Development minister who felicitated Deepa Malik",
+      "topic": "sports",
+      "source": {
+        "title": "Rio to Rise Celebrates 10 Years of India's Paralympic Success, Deepa Malik's 20-Year Journey",
+        "url": "https://www.mykhel.com/more-sports/rio-to-rise-celebrates-10-years-india-paralympic-success-deepa-maliks-20-year-journey-news-463349.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "WEBKIT",
+      "clue": "Apple software component flagged for inadequate state management in a cybersecurity alert",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Is your iPhone at risk? CERT-In flags Apple security flaws, warns of active exploitation",
+        "url": "https://argusenglish.in/technology/is-your-iphone-at-risk-cert-in-flags-apple-security-flaws-warns-of-active-exploitation",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "KISHAN",
+      "clue": "Surname of India's top men's all-format run-scorer in 2026 with 1,695 runs",
+      "topic": "sports",
+      "source": {
+        "title": "Indian Cricket 2026: Top Stats, Trophies, Historic Records and the Rise of a New Generation",
+        "url": "https://www.mykhel.com/cricket/indian-cricket-2026-top-stats-trophies-historic-records-and-the-rise-of-a-new-generation-463383.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "HAWKINS",
+      "clue": "Fictional town whose five-season saga gets a 1950s live-action prequel on Netflix",
+      "topic": "entertainment",
+      "source": {
+        "title": "Stranger Things Returns in 2028 With Other Worlds",
+        "url": "https://www.filmibeat.com/hollywood/news/2026/stranger-things-spin-off-other-worlds-542531.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "SANGAM",
+      "clue": "First part of a Seoul neighborhood hosting the 26th MBC television awards gala",
+      "topic": "entertainment",
+      "source": {
+        "title": "MBC Entertainment Awards 2026 Winners List: ZEROBASEONE’s Kim Tae Rae Bags Rookie Awards; WHO's Winning What?",
+        "url": "https://www.filmibeat.com/korean/mbc-entertainment-awards-2026-full-winners-list-with-names-best-entertainer-ost-couple-daesang-542649.html",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DEVI"
+        },
+        {
+          "word": "5D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "1A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "1D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "2D",
+          "guess": "BERTH"
+        },
+        {
+          "word": "4A",
+          "guess": "KERNEL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "MAPO"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "HAWKINS"
+        },
+        {
+          "word": "1D",
+          "guess": "JEMIMAH"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANI"
+        },
+        {
+          "word": "2D",
+          "guess": "BERTH"
+        },
+        {
+          "word": "7A",
+          "guess": "SANGAM"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "4A",
+          "guess": "SAFARI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "WEBKIT"
+        },
+        {
+          "word": "2D",
+          "guess": "BERTH"
+        },
+        {
+          "word": "1A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SMRITI"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANI"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "MAPO"
+        },
+        {
+          "word": "6A",
+          "guess": "RIVERDALE"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

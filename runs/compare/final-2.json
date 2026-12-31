@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#GOGOI###",
+    "###U#####",
+    "DEVI###D#",
+    "O##T###A#",
+    "H#CAPTCHA",
+    "A##R###L#",
+    "#VAIDEHI#",
+    "###S###A#",
+    "GHATS####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "GOGOI",
+      "clue": "Assam Congress chief Gaurav who raised objections to a Youth Congress post",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gaurav Gogoi Speaks to Youth Congress Chief Over Controversial Social Media Post",
+        "url": "https://www.pratidintime.com/national/gaurav-gogoi-speaks-to-youth-congress-chief-over-controversial-social-media-post-12960349",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "GUITARIST",
+      "clue": "Musical role of returning Indian Idol Season 17 singer Aaroh Shankar",
+      "topic": "entertainment",
+      "source": {
+        "title": "Indian Idol 17 EXCLUSIVE: Aaroh Shankar Returns After Season 16. What He Hopes To Learn From Shreya-Himesh?",
+        "url": "https://www.filmibeat.com/television/news/2026/indian-idol-17-contestant-aaroh-shankar-returning-season-16-what-he-hopes-to-learn-from-judges-542641.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DEVI",
+      "clue": "Annapurna ___, Union Minister who was Chief Guest at the Rio to Rise event",
+      "topic": "sports",
+      "source": {
+        "title": "Rio to Rise Celebrates 10 Years of India's Paralympic Success, Deepa Malik's 20-Year Journey",
+        "url": "https://www.mykhel.com/more-sports/rio-to-rise-celebrates-10-years-india-paralympic-success-deepa-maliks-20-year-journey-news-463349.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "DOHA",
+      "clue": "Qatari city where Pranav V won the FIDE World Rapid Championship",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi hails 20-year-old Pranav V after historic World Rapid Championship triumph",
+        "url": "https://argusenglish.in/sports/pm-modi-hails-20-year-old-pranav-v-after-historic-world-rapid-championship-triumph",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "DAHLIA",
+      "clue": "Purple ___, Chinese drama headlined by Chen Jingke and Alyssa Chia",
+      "topic": "entertainment",
+      "source": {
+        "title": "Purple Dahlia Episode 8 Release Timings: Will Li Hua Expose Her Ex-Husband's Affair? Qiu Yue In Trouble?",
+        "url": "https://www.filmibeat.com/ott/purple-dahlia-episode-8-release-timings-dailymotion-netflix-chen-jingke-alyssa-chia-cdrama-new-ep-542543.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CAPTCHA",
+      "clue": "Verification step requested on the UP CM Kamal Yojana portal before searching",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP CM Kamal Yojana verification status: Check application, payment and correction updates",
+        "url": "https://argusenglish.in/india/up-cm-kamal-yojana-verification-status-check-application-payment-and-correction-updates",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "VAIDEHI",
+      "clue": "First name of actress ___ Nair, playing Shanaya in Humari Radha",
+      "topic": "entertainment",
+      "source": {
+        "title": "Humari Radha Actress Vaidehi Nair On Making TV Lead Debut After 8 Years, New Year 2027 Resolutions- EXCLUSIVE",
+        "url": "https://www.filmibeat.com/television/news/2026/humari-radha-actress-vaidehi-nair-on-making-tv-lead-debut-after-8-years-new-year-2027-resolutions-541483.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GHATS",
+      "clue": "Famous Varanasi features that inspired the new cricket stadium's spectator stands",
+      "topic": "sports",
+      "source": {
+        "title": "Varanasi Stadium: Narendra Modi to unveil IPL 2027 stadium as Dates Revealed for Inauguration",
+        "url": "https://www.mykhel.com/cricket/varanasi-stadium-narendra-modi-to-unveil-ipl-2027-stadium-as-dates-revealed-for-inauguration-463337.html",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DOHA"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVI"
+        },
+        {
+          "word": "7A",
+          "guess": "GHATS"
+        },
+        {
+          "word": "6A",
+          "guess": "VAIDEHI"
+        },
+        {
+          "word": "4D",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "1A",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "2D",
+          "guess": "GUITARIST"
+        },
+        {
+          "word": "5A",
+          "guess": "AADHAAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VAIDEHI"
+        },
+        {
+          "word": "4D",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "1A",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "3D",
+          "guess": "DOHA"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVI"
+        },
+        {
+          "word": "2D",
+          "guess": "GUITARIST"
+        },
+        {
+          "word": "5A",
+          "guess": "AADHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "GHATS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GAURAV"
+        },
+        {
+          "word": "3D",
+          "guess": "DOHA"
+        },
+        {
+          "word": "5A",
+          "guess": "CAPTCHA"
+        },
+        {
+          "word": "6A",
+          "guess": "VAIDEHI"
+        },
+        {
+          "word": "4D",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVI"
+        },
+        {
+          "word": "2D",
+          "guess": "CONTESTANT"
+        },
+        {
+          "word": "7A",
+          "guess": "GHATS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

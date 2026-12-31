@@ -1,0 +1,88 @@
+{
+  "policy_version": 0,
+  "candidates": 114,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1D",
+      "answer": "DADA",
+      "clue": "Nandamuri Balakrishna's Telugu film that crossed ₹35 crore worldwide",
+      "topic": "entertainment",
+      "length": 4,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "2D",
+      "answer": "TIMEPIECE",
+      "clue": "Luxury wrist accessory worn by both Hardik Pandya and Rao Inderjeet Singh Yadav",
+      "topic": "entertainment",
+      "length": 9,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "3A",
+      "answer": "DAHLIA",
+      "clue": "Purple ___, Chinese drama starring Chen Jingke and Alyssa Chia",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 3
+    },
+    {
+      "id": "4D",
+      "answer": "SHISHU",
+      "clue": "___ Mitra, Assam Police child-protection award given to 49 officers",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 3
+    },
+    {
+      "id": "5A",
+      "answer": "SCANNER",
+      "clue": "NADA came under this after limited presence at Bhubaneswar's university athletics meet",
+      "topic": "sports",
+      "length": 7,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "5D",
+      "answer": "SQUAD",
+      "clue": "Lineup of 20 players that Vedanta Kalinga Lancers assembled for title defence",
+      "topic": "sports",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    },
+    {
+      "id": "6A",
+      "answer": "BREACH",
+      "clue": "Axis Bank says its December incident is not yet a confirmed data ___",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    },
+    {
+      "id": "7A",
+      "answer": "EXILE",
+      "clue": "Sheikh Hasina spent more than two years in this inside India",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    }
+  ]
+}

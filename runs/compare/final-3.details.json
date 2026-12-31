@@ -1,0 +1,88 @@
+{
+  "policy_version": 0,
+  "candidates": 125,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "INTERCEPT",
+      "clue": "News outlet challenging Trump's $100,000-a-month Truth Social scheme, after 'The'",
+      "topic": "current_affairs",
+      "length": 9,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "2D",
+      "answer": "TRACKERS",
+      "clue": "Standard stats services showing Ronaldo's 35 strikes and three assists in 2026",
+      "topic": "sports",
+      "length": 8,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "3A",
+      "answer": "KUSHA",
+      "clue": "Content creator ___ Kapila, criticized after a Yuvaa panel water joke",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "4D",
+      "answer": "SACNILK",
+      "clue": "Box office tracking website that reported Irandu Vaanam's Day 5 figures",
+      "topic": "entertainment",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 3
+    },
+    {
+      "id": "5D",
+      "answer": "TALLY",
+      "clue": "Monday's ₹15.35 crore box office total for King before Tuesday's dip",
+      "topic": "entertainment",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "6A",
+      "answer": "PRAGG",
+      "clue": "Short moniker for India's chess ace who defeated Magnus Carlsen",
+      "topic": "sports",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "7D",
+      "answer": "GOGOI",
+      "clue": "Akhil ___, the Sivasagar MLA who criticised remarks against flood protesters",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "8A",
+      "answer": "BYPOLL",
+      "clue": "Special Assam vote for three BTC seats, including 40-Rowta",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    }
+  ]
+}

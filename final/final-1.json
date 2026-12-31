@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "##G###M##",
+    "#OLYMPICS",
+    "O#A#I#S#H",
+    "P#S#T#H#U",
+    "A#G#R#R#B",
+    "QUOTA#A#M",
+    "U#W#####A",
+    "E##THARUN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "GLASGOW",
+      "clue": "Scottish host city for the 2026 Commonwealth Games where India won 39 medals",
+      "topic": "sports",
+      "source": {
+        "title": "India at Commonwealth Games 2026: Top 5 Best Moments, Medal Tally by Sports, Highlights",
+        "url": "https://www.mykhel.com/more-sports/india-at-commonwealth-games-2026-top-5-best-moments-medal-tally-by-sports-highlights-463261.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "MISHRA",
+      "clue": "Surname of Hindi cinema actor who underwent a Shuddhikaran ritual before portraying Sai Baba",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tera Sai: Sanjay Mishra Undergoes 'Shuddhikaran' Ritual Before Stepping Into Sai Baba's Role; WATCH Video",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/tera-sai-sanjay-mishra-undergoes-shuddhikaran-ritual-before-stepping-into-sai-babas-role-watch-542553.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "OLYMPICS",
+      "clue": "2028 Los Angeles Games for which India's hockey teams qualified via Asian Games gold",
+      "topic": "sports",
+      "source": {
+        "title": "Year Ender 2026: From Hockey Gold To Chess Glory, Five Sporting Moments That Made India Proud",
+        "url": "https://www.mykhel.com/more-sports/year-ender-2026-from-hockey-gold-to-chess-glory-five-sporting-moments-that-made-india-proud-463251.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "MITRA",
+      "clue": "Child-welfare award name given to 49 Assam Police officers in Guwahati",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Child Protection First Priority': DGP as Assam Police Awards 49 Shishu Mitras",
+        "url": "https://www.pratidintime.com/guwahati-news-breaking-latest/assam-police-honours-officers-child-protection-work-12957778",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SHUBMAN",
+      "clue": "First name of India's men's cricket leader gearing up for the 2027 Border-Gavaskar Trophy",
+      "topic": "sports",
+      "source": {
+        "title": "Sunil Gavaskar Hails India’s 2021 Gabba Heroics Ahead of Border-Gavaskar Trophy 2027",
+        "url": "https://www.mykhel.com/cricket/sunil-gavaskar-hails-india-s-2021-gabba-heroics-ahead-of-border-gavaskar-trophy-2027-463239.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "OPAQUE",
+      "clue": "How Singapore's driverless LRT windows turn near homes to safeguard residents' privacy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Viral video shows Singapore train windows turning opaque near homes, Indians ask if metros can adopt it",
+        "url": "https://argusenglish.in/travel-tourism/viral-video-shows-singapore-train-windows-turning-opaque-near-homes-indians-ask-if-metros-can-adopt",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "QUOTA",
+      "clue": "Limit on foreign players under review at Praful Patel's Indian football league meeting",
+      "topic": "sports",
+      "source": {
+        "title": "Praful Patel Calls Key Indian Football Stakeholders Meeting: ISL, IFL, IWL Issues on Agenda, FVS, National Call-up to be Discussed",
+        "url": "https://www.mykhel.com/football/praful-patel-calls-key-indian-football-stakeholders-meeting-isl-ifl-iwl-issues-on-agenda-463241.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "THARUN",
+      "clue": "First name of the director behind Mohanlal's Christmas crime drama Athimanoharam and Thudarum",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam Vs Athimanoharam Kerala Box Office Collection: How The Two Christmas Releases Fared?",
+        "url": "https://www.filmibeat.com/malayalam/news/2026/irandu-vaanam-vs-athimanoharam-kerala-box-office-collection-how-the-two-christmas-releases-fared-542527.html",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "5D",
+          "guess": "SHUBMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "MITRA"
+        },
+        {
+          "word": "2D",
+          "guess": "MISHRA"
+        },
+        {
+          "word": "7A",
+          "guess": "QUOTA"
+        },
+        {
+          "word": "6D",
+          "guess": "OPAQUE"
+        },
+        {
+          "word": "8A",
+          "guess": "TARUN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MISHRA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHISHU"
+        },
+        {
+          "word": "8A",
+          "guess": "THARUN"
+        },
+        {
+          "word": "6D",
+          "guess": "OPAQUE"
+        },
+        {
+          "word": "5D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3A",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "7A",
+          "guess": "QUOTA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SISHU"
+        },
+        {
+          "word": "6D",
+          "guess": "OPAQUE"
+        },
+        {
+          "word": "2D",
+          "guess": "MISHRA"
+        },
+        {
+          "word": "5D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASGOW"
+        },
+        {
+          "word": "3A",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "7A",
+          "guess": "QUOTA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
