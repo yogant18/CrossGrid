@@ -193,4 +193,12 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: web_src/style.css and web_src/app.js. The overflow test now compares with the real screen width.
 - How we checked it: 74 Python tests pass (one of them runs the 7 game-rule tests in Node). In Chromium at 1280x860, 390x844 and 360x640 we typed or tapped a full puzzle, used hint, reveal, check and pause, reloaded, and watched the replay. No console errors. We did not test Safari, Firefox or a real phone.
 - What I should learn from this: look at the screenshots. A passing test can measure the wrong thing.
+- Git commit: a2c1b95
+
+## [17] The project is now called CrossGrid
+- Date and time: 2026-12-31 18:06 +0530
+- Type: change
+- What we wanted: one name for the agent and the website. The first website name was "Eight Down".
+- What we changed: the name, icon and finish message on the website, and the titles of README.md and docs/ONE_PAGE_FACTS.md. The agent code was not touched, because its hash belongs to the finished runs.
+- How we checked it: all tests, and the phone-size browser test again.
 - Git commit: added with the next commit

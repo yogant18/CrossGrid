@@ -1,4 +1,4 @@
-# Facts for the one-page note
+# CrossGrid: facts for the one-page note
 
 Only real results. Write the note itself in your own words.
 

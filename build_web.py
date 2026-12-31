@@ -13,7 +13,7 @@ from common import ROOT, read_json
 sys.path.insert(0, str(ROOT / "hooks"))
 from check_secrets import PATTERNS, real_keys
 
-SCRAMBLE = b"eight-down"  # hides answers from a quick look; it is not real security
+SCRAMBLE = b"crossgrid"  # hides answers from a quick look; it is not real security
 SETTING_NAMES = {
     "headline_share": "Share of answers that appear in headlines", "familiarity": "How well known the answers are",
     "max_length": "Longest answer", "target_crossings": "Crossing letters",
@@ -107,7 +107,7 @@ def build(out=ROOT / "web", root=ROOT):
             shutil.rmtree(old) if old.is_dir() else old.unlink()
     shutil.copytree(ROOT / "web_src", out, dirs_exist_ok=True)
     data = json.dumps(site_data(root), ensure_ascii=False, separators=(",", ":"))
-    (out / "data.js").write_text(f"window.EIGHT_DOWN={data};\n", encoding="utf-8", newline="\n")
+    (out / "data.js").write_text(f"window.CROSSGRID={data};\n", encoding="utf-8", newline="\n")
     problems = find_problems(out, root)
     if problems:
         sys.exit("STOPPED. Do not publish web/:\n" + "\n".join(problems))

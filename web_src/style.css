@@ -31,10 +31,10 @@ nav .logo{font:800 25px/1 var(--serif);font-stretch:62%}
 .page{border-top:6px solid var(--ink);padding-top:20px;animation:in .3s ease-out}
 @keyframes in{from{opacity:0;transform:translateY(6px)}}
 
-/* front page: EIGHT runs across, DOWN runs down */
+/* front page: CROSS runs across, GRID runs down */
 .mast{display:grid;grid-template-columns:auto 1fr;column-gap:22px}
 .mast h1{display:contents}
-.eight{font:900 clamp(150px,18.400vw,236px)/.74 var(--serif);font-stretch:78%;letter-spacing:-.01em;padding-top:.06em}
+.cross{font:900 clamp(150px,18.400vw,236px)/.74 var(--serif);font-stretch:78%;letter-spacing:-.01em;padding-top:.06em}
 .fall{display:grid;grid-template-columns:46px 1fr;gap:0 22px}
 .down b{display:grid;place-items:center;height:46px;border:2px solid var(--ink);margin-bottom:-2px;background:var(--sheet);font:800 27px var(--serif);font-stretch:75%}
 .down b:first-child{background:var(--spot);color:var(--onspot)}
@@ -138,7 +138,7 @@ details>summary{cursor:pointer;font-weight:600;padding:8px 0}
 .wrap{padding:0 14px 32px}
 nav{gap:18px;padding:10px 0;font-size:14px;white-space:nowrap}nav .logo{font-size:23px}
 .page{border-top-width:5px;padding-top:12px}
-.mast{grid-template-columns:1fr}.eight{font-size:min(29vw,236px)}.fall{margin-top:14px}.mast p{font-size:16px}
+.mast{grid-template-columns:1fr}.cross{font-size:min(29vw,236px)}.fall{margin-top:14px}.mast p{font-size:16px}
 .cards{grid-template-columns:1fr;margin-top:22px}
 .card,.card:first-child,.card:last-child{border:0;border-bottom:1px solid var(--rule);padding:18px 0 22px}
 .card h2,.card:first-child h2{font-size:44px}

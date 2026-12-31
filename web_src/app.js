@@ -1,6 +1,6 @@
 /* The pages: front page, play, beat the AI, how it learned. */
 (function () {
-  const D = window.EIGHT_DOWN, G = window.Game, app = document.getElementById('app');
+  const D = window.CROSSGRID, G = window.Game, app = document.getElementById('app');
   const FANS = { sports_fan: 'Sports fan', entertainment_fan: 'Entertainment fan', current_affairs_fan: 'Current affairs fan' };
   const READS = { sports_fan: 'sports', entertainment_fan: 'entertainment', current_affairs_fan: 'current affairs' };
   const LIMIT = { sports_fan: 3, entertainment_fan: 4, current_affairs_fan: 6 };
@@ -20,7 +20,7 @@
 
   function open(puzzle) {  // answers are scrambled in data.js, so they are not readable at a glance
     if (!puzzle.open) {
-      const raw = atob(puzzle.secret), k = 'eight-down';
+      const raw = atob(puzzle.secret), k = 'crossgrid';
       const bytes = Uint8Array.from(raw, (c, i) => c.charCodeAt(0) ^ k.charCodeAt(i % k.length));
       puzzle.open = JSON.parse(new TextDecoder().decode(bytes));
     }
@@ -28,7 +28,7 @@
   }
 
   // ---------- saved progress ----------
-  const STORE = 'eight-down-v1';
+  const STORE = 'crossgrid-v1';
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { /* private window: play without saving */ }
   const stateOf = p => saved[p.id] || (saved[p.id] = G.newState());
@@ -57,8 +57,8 @@
 
   // ---------- front page ----------
   function home() {
-    app.innerHTML = `<div class="page"><header class="mast"><h1 aria-label="Eight Down"><span class="eight" aria-hidden="true">EIGHT</span></h1>
-      <div class="fall"><div class="down" aria-hidden="true"><b>D</b><b>O</b><b>W</b><b>N</b></div>
+    app.innerHTML = `<div class="page"><header class="mast"><h1 aria-label="CrossGrid"><span class="cross" aria-hidden="true">CROSS</span></h1>
+      <div class="fall"><div class="down" aria-hidden="true"><b>G</b><b>R</b><b>I</b><b>D</b></div>
       <p>Three crosswords made from three real days of news. Eight words each. Three AI readers have already played them. Can you do better?</p></div></header>
       <div class="cards">${D.puzzles.map(card).join('')}</div></div>`;
   }
@@ -201,7 +201,7 @@
     function finish(party) {
       if (!$('.done')) {
         const n = G.solved(s);
-        const html = `<section class="done"><h2>All eight down</h2><p>You solved ${plural(n, 'word')} in ${clock(s.seconds)}${n < 8 ? `, and used help for ${8 - n}` : ''}.</p>
+        const html = `<section class="done"><h2>Grid complete</h2><p>You solved ${plural(n, 'word')} in ${clock(s.seconds)}${n < 8 ? `, and used help for ${8 - n}` : ''}.</p>
           <a class="btn go" href="#/beat/${p.id}">See how you did against the AI</a></section>`;
         const phone = matchMedia('(max-width:900px)').matches;
         $(phone ? '.left' : '.clues').insertAdjacentHTML('afterbegin', html);
@@ -376,13 +376,13 @@
       if ((a.dataset.nav === 'home') === isHome && (isHome || (a.dataset.nav === 'learned' && name === 'learned'))) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    document.title = (name === 'learned' ? 'How it learned - ' : p ? `${day(p.date, { day: 'numeric', month: 'long' })} - ` : '') + 'Eight Down';
+    document.title = (name === 'learned' ? 'How it learned - ' : p ? `${day(p.date, { day: 'numeric', month: 'long' })} - ` : '') + 'CrossGrid';
     if (first !== true) { scrollTo(0, 0); app.focus({ preventScroll: true }); }
   }
   document.getElementById('theme').addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
-    try { localStorage.setItem('eight-down-theme', next); } catch (e) { /* not saved */ }
+    try { localStorage.setItem('crossgrid-theme', next); } catch (e) { /* not saved */ }
   });
   addEventListener('hashchange', route);
   addEventListener('pagehide', save);

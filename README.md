@@ -1,4 +1,4 @@
-# News crossword engine that learns
+# CrossGrid: a news crossword engine that learns
 
 Two agents in plain Python:
 
