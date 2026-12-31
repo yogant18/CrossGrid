@@ -88,3 +88,38 @@ Update to decisions 3 and 6: the plan was approved, so both are now accepted. De
 - Why: Google's docs say these models ignore temperature.
 - Downside: we cannot turn off randomness, so the same play can give different scores.
 - What would change it: a newer API version that supports it.
+
+## 13. Nine approved publishers
+- Status: approved on 2026-12-31
+- Options: open licences only; nine publishers; every publisher in the API
+- Why: open licences alone have almost no sports or entertainment. The nine have no AI ban that we found in robots.txt or terms.
+- Downside: the four Indian sites have not given permission, and their copyright terms are strict. Gemini's free tier may use the text to improve Google products.
+- What would change it: a publisher's objection or new terms.
+
+## 14. Trimmed articles, 1500 characters
+- Status: accepted
+- Options: full text; trimmed text
+- Why: smaller requests. The creator can only use words from the same trimmed text, so it is fair to the player.
+- Downside: the PDF says personas read full articles. Ours read the first part only.
+- What would change it: spare quota.
+
+## 15. Two clues for each word in one Helium request
+- Status: accepted
+- Options: ask again for rewrites; ask for a main and a backup clue at once
+- Why: Helium allows 20 requests a day. If both clues fail the check, code drops that word and builds a new grid, at most 3 times.
+- Downside: a new grid needs all 8 clues again.
+- What would change it: a higher limit.
+
+## 16. The LLM proposes changes and code limits them
+- Status: accepted
+- Options: the LLM edits the policy freely; fixed rules only; LLM with limits
+- Why: the LLM can explain why words were missed. Code stops big jumps, allows at most 3 changes, and checks each prediction by itself.
+- Downside: small steps may need more than 5 rounds.
+- What would change it: scores that move too slowly.
+
+## 17. The cache survives an archived run
+- Status: accepted
+- Options: clear the cache; keep it
+- Why: the same request gives the same saved answer, so a restart costs less quota.
+- Downside: a restarted run is not a new random sample for steps that did not change.
+- What would change it: wanting to measure luck. The `tag` option in llm.py makes a separate play.

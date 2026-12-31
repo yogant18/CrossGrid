@@ -6,13 +6,14 @@ Only true things go here. "Solved" means built and tested.
 
 | # | Problem | What we did | Status |
 |---|---|---|---|
-| 1 | The Guardian's terms ban our AI use | Changed the news source before building the news part | In progress: news part not built yet |
-| 2 | The first plan had a $10 API budget and I wanted $0 | Moved to Gemini's free tier | In progress: no real LLM call yet |
-| 3 | Helium allows only 20 requests a day | Split the work between two models | In progress: not built yet |
-| 4 | Free news arrives 24 hours late, which affects the last puzzle | We will warn when a day is incomplete | Open |
+| 1 | The Guardian's terms ban our AI use | Changed the news source before building the news part | Solved: news works for 5 real days |
+| 2 | The first plan had a $10 API budget and I wanted $0 | Moved to Gemini's free tier | Solved: real calls work on the free tier limits |
+| 3 | Helium allows only 20 requests a day | Split the work between two models | Built and tested. The real training run is still to come |
+| 4 | Free news arrives 24 hours late, which affects the last puzzle | The program warns when a day is incomplete | Built and tested. The last day will still be partly missing if we submit the same day |
 | 5 | Keys could reach GitHub by mistake | Keys stay in `.env`, and a hook blocks commits that contain keys | Solved: tested with fake keys |
 | 6 | The first grid search was too slow | Give up early and restart, instead of searching deeper | Solved: tested on 300 word lists |
-| 7 | Many news sites block AI crawlers | Checked robots.txt and terms for each site | In progress: list needs approval |
+| 7 | Many news sites block AI crawlers | Checked robots.txt and terms for each site | Solved: nine publishers approved |
+| 8 | The creator found too few words, so easy and hard settings made the same puzzle | Ask for 5 words from each article, then let code choose with the policy | Solved: checked on 5 real days |
 
 ## Why each model and tool
 
@@ -62,3 +63,15 @@ Only true things go here. "Solved" means built and tested.
 3. *How do you stop accidental words?* A new letter may not touch letters at its sides, and the cells before and after a word must be empty. `check_grid` then reads the whole grid again.
 
 **Small live change to practise:** make a crossing worth 2 points in `score_grid`. The two score tests should fail until you update them.
+
+### Step 3: The two agents and the learning loop
+
+**How the data flows:** saved news -> 100 or more candidate words -> about 40 that fit the policy -> best grid -> two clues for each word -> fact check -> three plays -> evidence table -> at most 3 policy changes -> next day.
+
+**Likely questions**
+
+1. *How do you stop answer leaks?* "The player gets a PlayerView object with only clues, lengths, known letters and its own reading. A test plays with no articles and checks that no answer or link is in any prompt."
+2. *How do you know the player did not change?* "I log a hash of its code, prompt, model and settings in every round. The run also refuses to continue if any code changes."
+3. *Is the learning only an LLM guess?* "No. Code counts who solved what, limits each change, and checks last round's predictions. The LLM explains the evidence and proposes the changes."
+
+**Small live change to practise:** change `MAX_CHANGES` from 3 to 2 in `learner.py` and fix the test that fails.

@@ -125,4 +125,37 @@ Old entries are never deleted. Mistakes get a correction entry.
 - Type: fix
 - What happened: entry 9 says we read the terms of all 25 remaining sites. That is wrong. We read 17. The other 8 had no terms page we could find or open, so they are not on the proposed list: easternmirrornagaland.com, indulgexpress.com, cinemaexpress.com, bollyspice.com, urbanasian.com, homegrown.co.in, si.com, oakpark.com.
 - What I should learn from this: count again before writing a number down.
+- Git commit: a1c6479
+
+## [11] News, Gemini client, player, creator and learning loop
+- Date and time: 2026-12-31 16:43 +0530
+- Type: feature
+- What we wanted: the full project, tested with fake answers before real training.
+- What happened: 68 tests pass. They include full 5-round fake runs (too hard, too easy, one persona only), stop and resume, answer-leak checks, and a check that final days are not used in training. Real news for all 5 training days is saved: 12 articles for each main topic and 5 others per day.
+- Root cause: not applicable
+- What we tried that did not work: see entry 12
+- What we changed: config.json, llm.py, news.py, player.py, game.py, creator.py, learner.py, run.py, policy_v0.json, tests/
+- How we checked it: `python -m unittest discover tests` gave "Ran 68 tests, OK". Real smoke test: one creator puzzle, never played, and one player game on the made-up sample puzzle (7 of 8 solved with no news).
+- What I should learn from this: a player with no news still solved 7 of 8 sample words, so easy general words make a puzzle too easy.
+- Git commit: c093620, and the next commit
+
+## [12] Too few candidate words, so the policy could not steer
+- Date and time: 2026-12-31 16:43 +0530
+- Type: failure / fix
+- What we wanted: enough different words, so that a new policy gives a different puzzle.
+- What happened: the first real try gave 35 words, mostly very common ones. A new prompt made it worse: 23 words and only 1 valid grid, so easy and hard policies gave the same puzzle.
+- Root cause: we asked for one big list. The model gave few words and mostly long ones.
+- What we tried that did not work: asking for "at least" a number of words for each topic, with at most 2 words from an article.
+- What we changed: creator.py now asks for 5 words from every article, some of them short. Code then picks about 40 words that fit the policy before it builds the grid.
+- How we checked it: 100 to 137 words on each training day. Easy settings gave 8 headline words, neutral 4 and hard 0, on all 5 days.
+- What I should learn from this: check that a setting really changes the result before trying to learn that setting.
+- Git commit: (added with the next commit)
+
+## [13] Smaller problems found while testing
+- Date and time: 2026-12-31 16:43 +0530
+- Type: fix
+- What happened: (a) printing a rupee sign crashed on Windows: "UnicodeEncodeError: 'charmap' codec can't encode character '\u20b9'". (b) Some headlines ended with the site name. (c) One clue test used "Voters" for the answer VOTE, which contains the answer, so the test was wrong.
+- What we changed: run.py prints in UTF-8, news.py removes the site name, tests/test_agents.py
+- How we checked it: 68 tests pass and real headlines were read again.
+- What I should learn from this: real data shows problems that fake data does not.
 - Git commit: (added with the next commit)

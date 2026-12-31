@@ -18,7 +18,7 @@ from game import make_view, play
 from learner import apply_changes, average_distance, check_predictions, distance
 from player import PERSONAS, player_hash
 
-creator.RESTARTS = 40  # fewer than in a real run, to keep the tests fast
+creator.RESTARTS = 10  # fewer than in a real run, to keep the tests fast
 CONFIG = read_json(ROOT / "config.json")
 POLICY = read_json(ROOT / "policy_v0.json")
 SAMPLE = read_json(ROOT / "brief" / "sample_puzzle.json")
@@ -161,6 +161,11 @@ class CreatorTests(unittest.TestCase):
             return sum(w["in_headline"] for w in info["words"])
         self.assertGreater(headline_words(1.0), headline_words(0.0))
 
+        def familiarity(wanted):
+            _, info = create_puzzle("t", fake_news(DAY), {**POLICY, "familiarity": wanted}, FakeLLM(ALWAYS))
+            return sum(w["familiarity"] for w in info["words"])
+        self.assertGreater(familiarity(5), familiarity(2))
+
         llm = FakeLLM(ALWAYS)
         policy = {**POLICY, "lessons": ["Use one number from the story."], "max_length": 5, "familiarity": 5,
                   "clue_directness": {"sports": 5, "entertainment": 1, "current_affairs": 1}}
@@ -168,7 +173,7 @@ class CreatorTests(unittest.TestCase):
         data = {job: d for job, _, d in llm.calls}
         self.assertEqual(data["clues"]["lessons"], policy["lessons"])
         self.assertTrue(any("very direct" in w["directness"] for w in data["clues"]["words"]))
-        self.assertEqual((data["candidates"]["max_length"], data["candidates"]["wanted_familiarity"]), (5, 5))
+        self.assertEqual(data["candidates"]["max_length"], 5)
         self.assertLessEqual(max(len(w["answer"]) for w in puzzle["words"]), 5)
 
 

@@ -2,19 +2,20 @@
 
 Every choice that can be learned comes from the policy.
 """
-import math
+import random
 import re
 
 from grid import build_grid
 
 TOPICS = ("sports", "entertainment", "current_affairs")
-RESTARTS = 400  # random grids tried for each puzzle
+POOLS, POOL_SIZE = 4, 40  # word groups tried for each puzzle, and words in each group
+RESTARTS = 100  # random grids tried for each group
 MAX_GRIDS = 3  # if a word has no good clue, drop the word and build a new grid
 SAD = re.compile(r"\b(kill\w*|dead|death\w*|die[sd]?|dying|murder\w*|rape\w*|suicid\w*|crash\w*|blast\w*|"
                  r"bomb\w*|terror\w*|shooting|shot dead|funeral|condolence\w*|tragedy|tragic|massacre|"
                  r"assault\w*|abuse\w*|genocide|war crimes?|casualt\w*|drown\w*|stampede|passes away|passed away)\b", re.I)
 DULL = set("THE AND FOR WITH FROM THAT THIS HAVE WILL SAID SAYS ALSO AFTER BEFORE OVER MORE MOST NEW NEWS "
-           "YEAR DAY TIME PEOPLE FIRST LAST".split())
+           "YEAR DAY TIME PEOPLE FIRST LAST ALL ANY BOTH HERE WHAT WHEN WHO HOW WHY".split())
 
 DIRECTNESS = {
     1: "very indirect: hint at the story, the solver must work it out",
@@ -24,19 +25,18 @@ DIRECTNESS = {
     5: "very direct: almost a definition, plus the main facts of the story",
 }
 
-CANDIDATE_SYSTEM = """You choose answers for a crossword about one day's news.
-For every article you use, pick words that are important to that story.
+CANDIDATE_SYSTEM = """You choose possible answers for a crossword about one day's news.
+Go through every article in the list. For each one give 5 different answers that matter to that story.
 Rules for each answer:
 - one single word, letters A-Z only, copied exactly as it is spelled in that article
 - 3 letters or more, and not longer than "max_length"
 - a noun, name, or strong verb that a clue about the story can lead to
-- no death, violence, crime or tragedy
-- no everyday filler words
+- no death, violence, crime or tragedy, and no everyday filler words
+For each article, at least 2 answers must have only 3 to 5 letters.
+For each article, mix words that everybody knows with names, places or special terms that fewer people know,
+and mix words from the headline with words that appear only in the text.
 "familiarity" means how well an ordinary Indian newspaper reader knows the word:
-1 = almost nobody, 3 = many people, 5 = everybody.
-Try to give words close to the wanted familiarity, but always report the true number.
-Give about "how_many" words for each topic. Use many different articles.
-Mix words that appear in headlines with words that appear only in the article text."""
+1 = almost nobody, 3 = many people, 5 = everybody. Use the whole scale honestly."""
 
 CLUE_SYSTEM = """You write clues for a news crossword that people should enjoy.
 For every answer write two different clues: "clue" is your best one, "backup" is a second one.
@@ -123,18 +123,17 @@ def clue_problem(answer, clue):
 # ---------- LLM steps ----------
 
 def find_candidates(articles, policy, llm):
-    how_many = {t: max(8, math.ceil(45 * policy["topic_mix"][t])) for t in TOPICS}
-    data = {"how_many": how_many, "max_length": policy["max_length"],
-            "wanted_familiarity": policy["familiarity"],
-            "articles": [{"id": str(n), "topic": a["topic"], "headline": a["title"], "text": a["text"]}
-                         for n, a in enumerate(articles) if a["topic"] in TOPICS and not SAD.search(a["title"])]}
-    schema = {"type": "object", "required": ["candidates"], "properties": {"candidates": {
-        "type": "array", "items": {"type": "object", "required": ["answer", "article_id", "familiarity"],
-                                   "properties": {"answer": {"type": "string"}, "article_id": {"type": "string"},
-                                                  "familiarity": {"type": "integer"}}}}}}
-    raw = llm.ask("candidates", CANDIDATE_SYSTEM, data, schema)["candidates"]
-    numbers = {str(n): a["id"] for n, a in enumerate(articles)}
-    raw = [{**c, "article_id": numbers.get(c["article_id"])} for c in raw]
+    """Ask for words from every article. The grid step then chooses with the policy."""
+    usable = {str(n): a for n, a in enumerate(articles) if a["topic"] in TOPICS and not SAD.search(a["title"])}
+    data = {"max_length": policy["max_length"],
+            "articles": [{"id": n, "headline": a["title"], "text": a["text"]} for n, a in usable.items()]}
+    word = {"type": "object", "required": ["answer", "familiarity"],
+            "properties": {"answer": {"type": "string"}, "familiarity": {"type": "integer"}}}
+    schema = {"type": "object", "required": ["articles"], "properties": {"articles": {
+        "type": "array", "items": {"type": "object", "required": ["id", "words"], "properties": {
+            "id": {"type": "string"}, "words": {"type": "array", "items": word}}}}}}
+    found = llm.ask("candidates", CANDIDATE_SYSTEM, data, schema)["articles"]
+    raw = [{**w, "article_id": usable[f["id"]]["id"]} for f in found if f["id"] in usable for w in f["words"]]
     return check_candidates(raw, articles, policy)
 
 
@@ -177,6 +176,31 @@ def policy_score(policy):
     return score
 
 
+def choose_pool(candidates, policy, rng):
+    """Pick about 40 words that fit the policy: topic, headline share and familiarity."""
+    pool = []
+    for topic in TOPICS:
+        for in_headline, share in ((True, policy["headline_share"]), (False, 1 - policy["headline_share"])):
+            group = [c for c in candidates if c["topic"] == topic and c["in_headline"] == in_headline]
+            # Best fit first. The random part makes every pool a little different.
+            group.sort(key=lambda c: abs(c["familiarity"] - policy["familiarity"]) + rng.random())
+            pool += group[:round(POOL_SIZE * policy["topic_mix"][topic] * share)]
+    return pool
+
+
+def best_grid(candidates, policy, seed):
+    """Try several pools and keep the best grid. If all fail, use every candidate."""
+    rng, results = random.Random(seed), []
+    for n in range(POOLS):
+        results.append(build_grid(choose_pool(candidates, policy, rng), seed + n, RESTARTS, 30,
+                                  policy["topic_mix"], policy["target_crossings"], policy_score(policy)))
+    good = [r for r in results if r["ok"]]
+    if good:
+        return max(good, key=lambda r: r["score"])
+    return build_grid(candidates, seed, RESTARTS * POOLS, 60,
+                      policy["topic_mix"], policy["target_crossings"], policy_score(policy))
+
+
 def create_puzzle(puzzle_id, news, policy, llm, seed=0):
     """Returns (puzzle without plays, details for the learning step)."""
     articles = news["articles"]
@@ -185,8 +209,7 @@ def create_puzzle(puzzle_id, news, policy, llm, seed=0):
     dropped = []
     for attempt in range(MAX_GRIDS):
         left = [c for c in candidates if c["answer"] not in {d["answer"] for d in dropped}]
-        built = build_grid(left, seed + attempt, RESTARTS, 30, policy["topic_mix"],
-                           policy["target_crossings"], policy_score(policy))
+        built = best_grid(left, policy, seed + 100 * attempt)
         if not built["ok"]:
             raise CreatorFailed(f"{built['reason']} from {len(left)} candidates")
         clues = write_clues(built["words"], articles, policy, llm)

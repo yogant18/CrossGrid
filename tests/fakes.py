@@ -33,12 +33,11 @@ class FakeLLM:
         return getattr(self, job)(system, data, schema)
 
     def candidates(self, system, data, schema):
-        found = []
-        for a in data["articles"]:
-            for word in (a["headline"] + " " + a["text"]).upper().replace(".", "").split():
-                if word in POOL[a["topic"]].split():
-                    found.append({"answer": word, "article_id": a["id"], "familiarity": 2 + len(word) % 4})
-        return {"candidates": found}
+        nouns = {w for text in POOL.values() for w in text.split()}
+        return {"articles": [{"id": a["id"], "words": [
+            {"answer": w, "familiarity": 2 + len(w) % 4}
+            for w in (a["headline"] + " " + a["text"]).upper().replace(".", "").split() if w in nouns]}
+            for a in data["articles"]]}
 
     def clues(self, system, data, schema):
         out = []
