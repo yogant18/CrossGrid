@@ -25,8 +25,7 @@ Two agents in plain Python:
 
 ```mermaid
 flowchart LR
-  N[News] --> C[Creator]
-  C -->|puzzle| P[Player]
+  C[Creator] -->|news puzzle| P[Player]
   P -->|scores| L[Learning step]
   L -->|new settings| C
 ```
