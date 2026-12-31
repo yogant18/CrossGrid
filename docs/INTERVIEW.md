@@ -19,3 +19,17 @@
 3. *How do you know improvement is not luck?* Five rounds cannot prove it, because each day has different news. We compare the first and last policy on the same 3 unseen days and repeat the plays. Three days is still a small sample.
 
 **Small live change to practise:** change the miss limit of one persona and explain which tests should fail.
+
+## Step 2: Grid engine
+
+**What we built:** `grid.py` turns a word list into a 9x9 grid with 8 connected words.
+
+**How the data flows:** word list -> remove bad and repeated words -> try 200 random restarts -> score each valid grid -> number the best one -> check it again -> return it.
+
+**Likely questions**
+
+1. *What is backtracking?* Add a word. If you get stuck later, take it out and try another.
+2. *Why restarts too?* A bad early choice makes a crowded grid that cannot be finished. Starting again was about 5 times faster than searching deeper.
+3. *How do you stop accidental words?* A new letter may not touch letters at its sides, and the cells before and after a word must be empty. `check_grid` then reads the whole grid again.
+
+**Small live change to practise:** make a crossing worth 2 points in `score_grid`. The two score tests should fail until you update them.

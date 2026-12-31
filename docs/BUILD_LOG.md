@@ -25,3 +25,61 @@ Old entries are never deleted. Mistakes get a correction entry.
 - How we checked it: not checked. A person must read the official terms.
 - What I should learn from this: a free API key does not mean every use is allowed. Check the terms before building on a source.
 - Git commit: 5b879e0
+
+## [3] Grid engine was too slow and often failed
+- Date and time: 2026-12-31 15:16 +0530
+- Type: failure / fix
+- What we wanted: a valid 8-word grid in a few seconds.
+- What happened: the first benchmark was stopped after about 9 minutes with no rows shown. A test failed with "no valid grid in 5 restarts (all restarts used)".
+- Root cause: each restart could try 300 placements. Once 6 or 7 words are placed, almost every branch is a dead end (2224 of 3299 searches with 6 words, 2074 of 2118 with 7). We wasted time in crowded grids.
+- What we tried that did not work: a limit of 300 steps took 0.094 seconds per valid grid.
+- What we changed: grid.py, MAX_STEPS from 300 to 20, which took 0.017 seconds per valid grid. tests/test_grid.py now allows 50 restarts, because 5 random tries can fail by bad luck.
+- How we checked it: `python -m unittest discover tests` gave 19 tests OK. `python benchmark_grid.py` gave the table in entry 5.
+- What I should learn from this: with random search, giving up early and starting again can beat searching deeper.
+- Git commit: (added with the next commit)
+
+## [4] A test had the wrong position
+- Date and time: 2026-12-31 15:16 +0530
+- Type: fix
+- What we wanted: a test for a legal crossing.
+- What happened: test_legal_crossing failed with "False is not true".
+- Root cause: the test was wrong. BUDGET has 6 letters and ran off the bottom of the grid.
+- What we tried that did not work: nothing
+- What we changed: tests/test_grid.py, moved the words up one row.
+- How we checked it: `python -m unittest discover tests` gave 19 tests OK.
+- What I should learn from this: when a test fails, the test itself can be the bug.
+- Git commit: (added with the next commit)
+
+## [5] Grid engine and validator
+- Date and time: 2026-12-31 15:16 +0530
+- Type: feature
+- What we wanted: a valid 9x9 grid with 8 connected words, without an LLM.
+- What happened: 50 random lists for each size, from 119 hand-written words (not real news), 200 restarts:
+
+| Words in list | Success | Average seconds | Slowest | Average crossings |
+|---|---|---|---|---|
+| 8 | 12/50 | 0.25 | 0.29 | 7.3 |
+| 10 | 32/50 | 0.35 | 0.50 | 7.6 |
+| 12 | 43/50 | 0.49 | 0.59 | 7.8 |
+| 15 | 49/50 | 0.76 | 0.98 | 7.9 |
+| 25 | 50/50 | 1.56 | 2.16 | 8.6 |
+| 40 | 50/50 | 2.61 | 3.35 | 8.9 |
+
+- Root cause: not applicable. The 7 failures at 12 words and the 1 at 15 were not impossible: all 8 worked with 3000 restarts. The failures at 8 and 10 were not retested.
+- What we tried that did not work: see entry 3.
+- What we changed: grid.py, benchmark_grid.py, tests/
+- How we checked it: 19 tests OK. Our checker and check_puzzle.py gave the same verdict on the sample, 8 hand-made broken grids and 1000 randomly changed grids.
+- What I should learn from this: more candidate words make the grid much easier to build.
+- Git commit: (added with the next commit)
+
+## [6] Real API keys were put in the template file
+- Date and time: 2026-12-31 15:16 +0530
+- Type: fix
+- What we wanted: keys available to the program but never in git.
+- What happened: both keys were in .env.example, which git tracks. They had not been committed.
+- Root cause: the template did not clearly say to copy it to .env first.
+- What we tried that did not work: nothing
+- What we changed: moved the file to .env (ignored by git), restored a blank .env.example with a clearer note.
+- How we checked it: searched all commits and trackable files for both values: 0 matches.
+- What I should learn from this: .env.example is public, .env is private.
+- Git commit: (added with the next commit)

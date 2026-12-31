@@ -44,3 +44,26 @@ Status "proposed" means it is waiting for approval.
 - Why: with prompt-only caching, a repeated play returns the saved answer and shows zero randomness, which is false.
 - Downside: repeats use real quota.
 - What would change it: dropping the repeat plays.
+
+## 7. Grid search: random restarts with short backtracking
+- Status: accepted
+- Options: deep backtracking; random restarts only; restarts with short backtracking
+- Why: measured. A limit of 20 steps found valid grids about 5 times faster than 300 steps.
+- Downside: with small word lists it can fail even when a grid exists.
+- What would change it: real news days that give fewer than about 15 usable words. Then we raise the number of restarts.
+
+## 8. Grid score = crossings minus wrong topics
+- Status: accepted
+- Options: crossings only; topics only; both with equal weight
+- Why: easy to explain. One word from the wrong topic costs the same as one crossing. The policy can set a topic mix and a target number of crossings.
+- Downside: the equal weight is our choice, not something we measured.
+- What would change it: puzzles that keep missing the wanted topic mix.
+
+## 9. Keys are stored in .env
+- Status: accepted
+- Options: Windows environment variables; a .env file
+- Why: the keys were given in a file. llm.py and news.py will load .env into environment variables.
+- Downside: the keys sit in a plain text file on this computer.
+- What would change it: running on a shared computer.
+
+Update to decisions 3 and 6: the plan was approved, so both are now accepted. Decision 4 is still open.
