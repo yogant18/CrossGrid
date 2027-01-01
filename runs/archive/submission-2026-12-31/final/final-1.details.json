@@ -1,0 +1,88 @@
+{
+  "policy_version": 5,
+  "candidates": 114,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1D",
+      "answer": "GLASGOW",
+      "clue": "Scottish host city for the 2026 Commonwealth Games where India won 39 medals",
+      "topic": "sports",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "2D",
+      "answer": "MISHRA",
+      "clue": "Surname of Hindi cinema actor who underwent a Shuddhikaran ritual before portraying Sai Baba",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 1
+    },
+    {
+      "id": "3A",
+      "answer": "OLYMPICS",
+      "clue": "2028 Los Angeles Games for which India's hockey teams qualified via Asian Games gold",
+      "topic": "sports",
+      "length": 8,
+      "in_headline": false,
+      "familiarity": 5,
+      "directness": 3
+    },
+    {
+      "id": "4D",
+      "answer": "MITRA",
+      "clue": "Child-welfare award name given to 49 Assam Police officers in Guwahati",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 2
+    },
+    {
+      "id": "5D",
+      "answer": "SHUBMAN",
+      "clue": "First name of India's men's cricket leader gearing up for the 2027 Border-Gavaskar Trophy",
+      "topic": "sports",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "6D",
+      "answer": "OPAQUE",
+      "clue": "How Singapore's driverless LRT windows turn near homes to safeguard residents' privacy",
+      "topic": "current_affairs",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 2
+    },
+    {
+      "id": "7A",
+      "answer": "QUOTA",
+      "clue": "Limit on foreign players under review at Praful Patel's Indian football league meeting",
+      "topic": "sports",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "8A",
+      "answer": "THARUN",
+      "clue": "First name of the director behind Mohanlal's Christmas crime drama Athimanoharam and Thudarum",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": false,
+      "familiarity": 2,
+      "directness": 1
+    }
+  ]
+}

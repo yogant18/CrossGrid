@@ -1,0 +1,88 @@
+{
+  "policy_version": 0,
+  "candidates": 124,
+  "crossings": 8,
+  "dropped": [],
+  "words": [
+    {
+      "id": "1A",
+      "answer": "GOGOI",
+      "clue": "Assam Congress chief Gaurav who raised objections to a Youth Congress post",
+      "topic": "current_affairs",
+      "length": 5,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "2D",
+      "answer": "GUITARIST",
+      "clue": "Musical role of returning Indian Idol Season 17 singer Aaroh Shankar",
+      "topic": "entertainment",
+      "length": 9,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    },
+    {
+      "id": "3A",
+      "answer": "DEVI",
+      "clue": "Annapurna ___, Union Minister who was Chief Guest at the Rio to Rise event",
+      "topic": "sports",
+      "length": 4,
+      "in_headline": true,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "3D",
+      "answer": "DOHA",
+      "clue": "Qatari city where Pranav V won the FIDE World Rapid Championship",
+      "topic": "sports",
+      "length": 4,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    },
+    {
+      "id": "4D",
+      "answer": "DAHLIA",
+      "clue": "Purple ___, Chinese drama headlined by Chen Jingke and Alyssa Chia",
+      "topic": "entertainment",
+      "length": 6,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 3
+    },
+    {
+      "id": "5A",
+      "answer": "CAPTCHA",
+      "clue": "Verification step requested on the UP CM Kamal Yojana portal before searching",
+      "topic": "current_affairs",
+      "length": 7,
+      "in_headline": false,
+      "familiarity": 4,
+      "directness": 3
+    },
+    {
+      "id": "6A",
+      "answer": "VAIDEHI",
+      "clue": "First name of actress ___ Nair, playing Shanaya in Humari Radha",
+      "topic": "entertainment",
+      "length": 7,
+      "in_headline": true,
+      "familiarity": 2,
+      "directness": 3
+    },
+    {
+      "id": "7A",
+      "answer": "GHATS",
+      "clue": "Famous Varanasi features that inspired the new cricket stadium's spectator stands",
+      "topic": "sports",
+      "length": 5,
+      "in_headline": false,
+      "familiarity": 3,
+      "directness": 3
+    }
+  ]
+}

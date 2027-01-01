@@ -28,7 +28,7 @@
   }
 
   // ---------- saved progress ----------
-  const STORE = 'crossgrid-v1';
+  const STORE = `crossgrid-${D.puzzles[0].date}`;  // new puzzles start with no old progress
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { /* private window: play without saving */ }
   const stateOf = p => saved[p.id] || (saved[p.id] = G.newState());

@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-28",
+  "news_date": "2026-12-29",
   "grid": [
-    "##D##T###",
-    "#DAHLIA##",
-    "##D##M##S",
-    "SCANNER#H",
-    "Q####P##I",
-    "U####I##S",
-    "A##BREACH",
-    "D####C##U",
-    "#EXILE###"
+    "#GOGOI###",
+    "###U#####",
+    "DEVI###D#",
+    "O##T###A#",
+    "H#CAPTCHA",
+    "A##R###L#",
+    "#VAIDEHI#",
+    "###S###A#",
+    "GHATS####"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 3,
-      "answer": "DADA",
-      "clue": "Nandamuri Balakrishna's Telugu film that crossed ₹35 crore worldwide",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "GOGOI",
+      "clue": "Assam Congress chief Gaurav who raised objections to a Youth Congress post",
+      "topic": "current_affairs",
       "source": {
-        "title": "Dada Box Office Collection Day 4: Nandamuri Balakrishna's Film Crosses ₹35 Crore Worldwide",
-        "url": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-4-nandamuri-balakrishna-film-crosses-35-crore-worldwide-542477.html",
-        "published_date": "2026-12-28"
+        "title": "Gaurav Gogoi Speaks to Youth Congress Chief Over Controversial Social Media Post",
+        "url": "https://www.pratidintime.com/national/gaurav-gogoi-speaks-to-youth-congress-chief-over-controversial-social-media-post-12960349",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "TIMEPIECE",
-      "clue": "Luxury wrist accessory worn by both Hardik Pandya and Rao Inderjeet Singh Yadav",
+      "col": 4,
+      "answer": "GUITARIST",
+      "clue": "Musical role of returning Indian Idol Season 17 singer Aaroh Shankar",
       "topic": "entertainment",
       "source": {
-        "title": "After Hardik Pandya, Rao Inderjeet Singh Yadav Shares Jacob & Co. Epic X Sport Rudra Edition Watch Moment",
-        "url": "https://www.filmibeat.com/promotions/rao-inderjeet-singh-yadav-jacob-co-epic-x-sport-rudra-edition-watch-012-542503.html",
-        "published_date": "2026-12-28"
+        "title": "Indian Idol 17 EXCLUSIVE: Aaroh Shankar Returns After Season 16. What He Hopes To Learn From Shreya-Himesh?",
+        "url": "https://www.filmibeat.com/television/news/2026/indian-idol-17-contestant-aaroh-shankar-returning-season-16-what-he-hopes-to-learn-from-judges-542641.html",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "DAHLIA",
-      "clue": "Purple ___, Chinese drama starring Chen Jingke and Alyssa Chia",
-      "topic": "entertainment",
+      "row": 3,
+      "col": 1,
+      "answer": "DEVI",
+      "clue": "Annapurna ___, Union Minister who was Chief Guest at the Rio to Rise event",
+      "topic": "sports",
       "source": {
-        "title": "Purple Dahlia Episode 7 Release Timings TODAY: Qiu Yue's Secrets EXPOSED; Li Hua To BREAK UP With Him?",
-        "url": "https://www.filmibeat.com/ott/purple-dahlia-episode-7-release-timings-dailymotion-netflix-chen-jingke-alyssa-chia-cdrama-new-ep-542441.html",
-        "published_date": "2026-12-28"
+        "title": "Rio to Rise Celebrates 10 Years of India's Paralympic Success, Deepa Malik's 20-Year Journey",
+        "url": "https://www.mykhel.com/more-sports/rio-to-rise-celebrates-10-years-india-paralympic-success-deepa-maliks-20-year-journey-news-463349.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "DOHA",
+      "clue": "Qatari city where Pranav V won the FIDE World Rapid Championship",
+      "topic": "sports",
+      "source": {
+        "title": "PM Modi hails 20-year-old Pranav V after historic World Rapid Championship triumph",
+        "url": "https://argusenglish.in/sports/pm-modi-hails-20-year-old-pranav-v-after-historic-world-rapid-championship-triumph",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "4D",
       "direction": "down",
       "row": 3,
-      "col": 9,
-      "answer": "SHISHU",
-      "clue": "___ Mitra, Assam Police child-protection award given to 49 officers",
-      "topic": "current_affairs",
+      "col": 8,
+      "answer": "DAHLIA",
+      "clue": "Purple ___, Chinese drama headlined by Chen Jingke and Alyssa Chia",
+      "topic": "entertainment",
       "source": {
-        "title": "'Child Protection First Priority': DGP as Assam Police Awards 49 Shishu Mitras",
-        "url": "https://www.pratidintime.com/guwahati-news-breaking-latest/assam-police-honours-officers-child-protection-work-12957778",
-        "published_date": "2026-12-28"
+        "title": "Purple Dahlia Episode 8 Release Timings: Will Li Hua Expose Her Ex-Husband's Affair? Qiu Yue In Trouble?",
+        "url": "https://www.filmibeat.com/ott/purple-dahlia-episode-8-release-timings-dailymotion-netflix-chen-jingke-alyssa-chia-cdrama-new-ep-542543.html",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "SCANNER",
-      "clue": "NADA came under this after limited presence at Bhubaneswar's university athletics meet",
-      "topic": "sports",
+      "row": 5,
+      "col": 3,
+      "answer": "CAPTCHA",
+      "clue": "Verification step requested on the UP CM Kamal Yojana portal before searching",
+      "topic": "current_affairs",
       "source": {
-        "title": "Syringes Found In Washrooms, NADA Under Scanner Over Limited Presence at All India Inter-University Athletics Championships",
-        "url": "https://www.mykhel.com/more-sports/syringes-found-in-washrooms-nada-under-scanner-over-limited-presence-at-all-india-inter-university-463285.html",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "SQUAD",
-      "clue": "Lineup of 20 players that Vedanta Kalinga Lancers assembled for title defence",
-      "topic": "sports",
-      "source": {
-        "title": "HIL 2026-27: Vedanta Kalinga Lancers Retain 15 Players, Add Five New Signings Ahead of Title Defence",
-        "url": "https://www.mykhel.com/hockey/hil-2026-27-vedanta-kalinga-lancers-retain-15-players-add-five-new-signings-ahead-of-title-defence-463237.html",
-        "published_date": "2026-12-28"
+        "title": "UP CM Kamal Yojana verification status: Check application, payment and correction updates",
+        "url": "https://argusenglish.in/india/up-cm-kamal-yojana-verification-status-check-application-payment-and-correction-updates",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "6A",
       "direction": "across",
       "row": 7,
-      "col": 4,
-      "answer": "BREACH",
-      "clue": "Axis Bank says its December incident is not yet a confirmed data ___",
-      "topic": "current_affairs",
+      "col": 2,
+      "answer": "VAIDEHI",
+      "clue": "First name of actress ___ Nair, playing Shanaya in Humari Radha",
+      "topic": "entertainment",
       "source": {
-        "title": "Axis Bank incident: Six ways to protect your bank account amid rising cyber threats",
-        "url": "https://argusenglish.in/business/axis-bank-incident-six-ways-to-protect-your-bank-account-amid-rising-cyber-threats",
-        "published_date": "2026-12-28"
+        "title": "Humari Radha Actress Vaidehi Nair On Making TV Lead Debut After 8 Years, New Year 2027 Resolutions- EXCLUSIVE",
+        "url": "https://www.filmibeat.com/television/news/2026/humari-radha-actress-vaidehi-nair-on-making-tv-lead-debut-after-8-years-new-year-2027-resolutions-541483.html",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 2,
-      "answer": "EXILE",
-      "clue": "Sheikh Hasina spent more than two years in this inside India",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "GHATS",
+      "clue": "Famous Varanasi features that inspired the new cricket stadium's spectator stands",
+      "topic": "sports",
       "source": {
-        "title": "Sheikh Hasina’s Return Puts Assam CM’s ‘Don’t Improve Ties’ Remark Back in Focus",
-        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/sheikh-hasinas-return-puts-assam-cms-dont-improve-ties-remark-back-in-focus-12956046",
-        "published_date": "2026-12-28"
+        "title": "Varanasi Stadium: Narendra Modi to unveil IPL 2027 stadium as Dates Revealed for Inauguration",
+        "url": "https://www.mykhel.com/cricket/varanasi-stadium-narendra-modi-to-unveil-ipl-2027-stadium-as-dates-revealed-for-inauguration-463337.html",
+        "published_date": "2026-12-29"
       }
     }
   ],
@@ -131,36 +131,36 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "SCANNER"
-        },
-        {
-          "word": "1D",
-          "guess": "DADA"
-        },
-        {
-          "word": "5D",
-          "guess": "SQUAD"
+          "word": "3D",
+          "guess": "DOHA"
         },
         {
           "word": "3A",
-          "guess": "DAHLIA"
-        },
-        {
-          "word": "4D",
-          "guess": "SHISHU"
-        },
-        {
-          "word": "2D",
-          "guess": "JACOBCOEX"
-        },
-        {
-          "word": "6A",
-          "guess": "BREACH"
+          "guess": "DEVI"
         },
         {
           "word": "7A",
-          "guess": "EXILE"
+          "guess": "GHATS"
+        },
+        {
+          "word": "6A",
+          "guess": "VAIDEHI"
+        },
+        {
+          "word": "4D",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "1A",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "2D",
+          "guess": "GUITARIST"
+        },
+        {
+          "word": "5A",
+          "guess": "AADHAAR"
         }
       ],
       "gave_up": false,
@@ -170,75 +170,75 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "DADA"
-        },
-        {
-          "word": "3A",
-          "guess": "DAHLIA"
+          "word": "6A",
+          "guess": "VAIDEHI"
         },
         {
           "word": "4D",
-          "guess": "SHISHU"
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "1A",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "3D",
+          "guess": "DOHA"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVI"
         },
         {
           "word": "2D",
-          "guess": "JACOBANDCO"
+          "guess": "GUITARIST"
         },
         {
           "word": "5A",
-          "guess": "SCANNER"
-        },
-        {
-          "word": "5D",
-          "guess": "SQUADS"
-        },
-        {
-          "word": "6A",
-          "guess": "BREACH"
+          "guess": "AADHAR"
         },
         {
           "word": "7A",
-          "guess": "EXILE"
+          "guess": "GHATS"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "EXILE"
+          "word": "1A",
+          "guess": "GAURAV"
         },
         {
-          "word": "4D",
-          "guess": "SISHU"
-        },
-        {
-          "word": "6A",
-          "guess": "BREACH"
-        },
-        {
-          "word": "1D",
-          "guess": "DADA"
-        },
-        {
-          "word": "2D",
-          "guess": "WATCH"
-        },
-        {
-          "word": "3A",
-          "guess": "DAHLIA"
-        },
-        {
-          "word": "5D",
-          "guess": "SQUAD"
+          "word": "3D",
+          "guess": "DOHA"
         },
         {
           "word": "5A",
-          "guess": "SCANNER"
+          "guess": "CAPTCHA"
+        },
+        {
+          "word": "6A",
+          "guess": "VAIDEHI"
+        },
+        {
+          "word": "4D",
+          "guess": "DAHLIA"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVI"
+        },
+        {
+          "word": "2D",
+          "guess": "CONTESTANT"
+        },
+        {
+          "word": "7A",
+          "guess": "GHATS"
         }
       ],
       "gave_up": false,

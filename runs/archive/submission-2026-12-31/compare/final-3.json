@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "INTERCEPT",
+    "########R",
+    "####KUSHA",
+    "##T###A#C",
+    "PRAGG#C#K",
+    "##L#O#N#E",
+    "##L#G#I#R",
+    "#BYPOLL#S",
+    "####I#K##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "INTERCEPT",
+      "clue": "News outlet challenging Trump's $100,000-a-month Truth Social scheme, after 'The'",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Court rules Trump scheme to sell early access to his Truth Social posts unconstitutional",
+        "url": "https://www.commondreams.org/newswire/court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TRACKERS",
+      "clue": "Standard stats services showing Ronaldo's 35 strikes and three assists in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Lionel Messi vs Cristiano Ronaldo in 2026: Club and Country Goals, Assists, and Trophies; Who was better this Calendar Year?",
+        "url": "https://www.mykhel.com/football/lionel-messi-vs-cristiano-ronaldo-in-2026-club-and-country-goals-assists-and-trophies-who-was-better-463447.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "KUSHA",
+      "clue": "Content creator ___ Kapila, criticized after a Yuvaa panel water joke",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kusha Kapila And Swati Sachdeva Face Backlash Over Jokes About Male Staff At Yuvaa Panel, Video Goes Viral",
+        "url": "https://www.filmibeat.com/bollywood/viral/2026/kusha-kapila-swati-sachdeva-face-backlash-over-jokes-about-male-staff-yuvaa-panel-video-goes-viral-542669.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "SACNILK",
+      "clue": "Box office tracking website that reported Irandu Vaanam's Day 5 figures",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal And Mamitha Baiju's Film Nears ₹55 Crore Worldwide",
+        "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-box-office-collection-day-5-vishnu-vishal-mamitha-baiju-film-nears-55-crore-worldwide-542665.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "TALLY",
+      "clue": "Monday's ₹15.35 crore box office total for King before Tuesday's dip",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Day 6: Shah Rukh Khan, Suhana Khan-starrer nears ₹200 crore in India, hits ₹383.68 cr worldwide",
+        "url": "https://argusenglish.in/entertainment/king-box-office-day-6-shah-rukh-khan-suhana-khan-starrer-nears-200-crore-in-india-hits-38368-cr",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PRAGG",
+      "clue": "Short moniker for India's chess ace who defeated Magnus Carlsen",
+      "topic": "sports",
+      "source": {
+        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen",
+        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "GOGOI",
+      "clue": "Akhil ___, the Sivasagar MLA who criticised remarks against flood protesters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam: Akhil Gogoi Slams Shrinkhal Chaliha Over Flood Protest Remarks",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/akhil-gogoi-shrinkhal-chaliha-sivasagar-flood-protest-12962603",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BYPOLL",
+      "clue": "Special Assam vote for three BTC seats, including 40-Rowta",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam: Counting for BTC Bypoll Underway; BPF Takes Early Lead in Rowta",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/btc-bypoll-fadaram-boro-rowta-counting-lead-12962577",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KUSHA"
+        },
+        {
+          "word": "6A",
+          "guess": "PRAGG"
+        },
+        {
+          "word": "7D",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "8A",
+          "guess": "BYPOLL"
+        },
+        {
+          "word": "5D",
+          "guess": "DAILY"
+        },
+        {
+          "word": "2D",
+          "guess": "TRACKERS"
+        },
+        {
+          "word": "1A",
+          "guess": "TELEGRAPH"
+        },
+        {
+          "word": "4D",
+          "guess": "SACNILK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KUSHA"
+        },
+        {
+          "word": "4D",
+          "guess": "SACNILK"
+        },
+        {
+          "word": "5D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "6A",
+          "guess": "PRAGG"
+        },
+        {
+          "word": "7D",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "8A",
+          "guess": "BYPOLL"
+        },
+        {
+          "word": "2D",
+          "guess": "OPTASPORTS"
+        },
+        {
+          "word": "1A",
+          "guess": "GUARDIAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KUSHA"
+        },
+        {
+          "word": "7D",
+          "guess": "GOGOI"
+        },
+        {
+          "word": "6A",
+          "guess": "PRAGG"
+        },
+        {
+          "word": "8A",
+          "guess": "BYPOLL"
+        },
+        {
+          "word": "5D",
+          "guess": "DAILY"
+        },
+        {
+          "word": "4D",
+          "guess": "SACNILK"
+        },
+        {
+          "word": "2D",
+          "guess": "SOFASORE"
+        },
+        {
+          "word": "1A",
+          "guess": "INTERCEPT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

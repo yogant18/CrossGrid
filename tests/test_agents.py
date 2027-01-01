@@ -262,7 +262,7 @@ class FullRunTests(unittest.TestCase):
     def test_final_days_are_never_used_in_training(self):
         self.train(FakeLLM(ALWAYS))
         self.assertFalse(set(self.days) & set(run.final_dates(CONFIG)))
-        self.assertEqual(run.final_dates(CONFIG), ["2026-12-28", "2026-12-29", "2026-12-30"])
+        self.assertEqual(run.final_dates({"submission_date": "2027-01-01"}), ["2026-12-29", "2026-12-30", "2026-12-31"])
         moved = {**CONFIG, "submission_date": "2026-12-29"}
         self.assertRaises(StopRun, run.check_dates, moved)
 
@@ -287,7 +287,7 @@ class FullRunTests(unittest.TestCase):
         changed = copy.deepcopy(CONFIG)
         changed["models"]["player"] = "another-model"
         self.assertRaises(StopRun, run.train, changed, FakeLLM(ALWAYS), self.base / "train", self.news)
-        later = {**CONFIG, "submission_date": "2027-01-01"}  # allowed: only the final days move
+        later = {**CONFIG, "submission_date": "2027-01-02"}  # allowed: only the final days move
         self.assertEqual(run.fingerprint(later), run.fingerprint(CONFIG))
 
     def test_final_and_compare(self):

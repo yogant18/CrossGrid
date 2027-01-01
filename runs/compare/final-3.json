@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-3",
-  "news_date": "2026-12-30",
+  "news_date": "2026-12-31",
   "grid": [
-    "INTERCEPT",
-    "########R",
-    "####KUSHA",
-    "##T###A#C",
-    "PRAGG#C#K",
-    "##L#O#N#E",
-    "##L#G#I#R",
-    "#BYPOLL#S",
-    "####I#K##"
+    "#####M###",
+    "#MANPOWER",
+    "#####M###",
+    "OVERSEAS#",
+    "U####N#O#",
+    "T##G#T#U#",
+    "AWARDS#L#",
+    "G##I#####",
+    "E##TENURE"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "INTERCEPT",
-      "clue": "News outlet challenging Trump's $100,000-a-month Truth Social scheme, after 'The'",
-      "topic": "current_affairs",
+      "col": 6,
+      "answer": "MOMENTS",
+      "clue": "Unforgettable cricketing highlights that defined 2026, like India's World Cup defence",
+      "topic": "sports",
       "source": {
-        "title": "Court rules Trump scheme to sell early access to his Truth Social posts unconstitutional",
-        "url": "https://www.commondreams.org/newswire/court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional",
-        "published_date": "2026-12-30"
+        "title": "Year Ender: Five International Cricket Moments That Defined 2026",
+        "url": "https://www.mykhel.com/cricket/year-ender-five-international-cricket-moments-that-defined-2026-463543.html",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "TRACKERS",
-      "clue": "Standard stats services showing Ronaldo's 35 strikes and three assists in 2026",
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "MANPOWER",
+      "clue": "What Jehue Gordon called India's billion-plus population as a force for 2036",
       "topic": "sports",
       "source": {
-        "title": "Lionel Messi vs Cristiano Ronaldo in 2026: Club and Country Goals, Assists, and Trophies; Who was better this Calendar Year?",
-        "url": "https://www.mykhel.com/football/lionel-messi-vs-cristiano-ronaldo-in-2026-club-and-country-goals-assists-and-trophies-who-was-better-463447.html",
-        "published_date": "2026-12-30"
+        "title": "India Can Produce Many More Neeraj Chopras: World Champion Jehue Gordon Backs 2036 Olympic Bid",
+        "url": "https://www.mykhel.com/more-sports/india-can-produce-more-neeraj-chopras-says-world-champion-jehue-gordon-463571.html",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "KUSHA",
-      "clue": "Content creator ___ Kapila, criticized after a Yuvaa panel water joke",
+      "row": 4,
+      "col": 1,
+      "answer": "OVERSEAS",
+      "clue": "Describing foreign markets where SRK's King grossed Rs 158.75 crore",
       "topic": "entertainment",
       "source": {
-        "title": "Kusha Kapila And Swati Sachdeva Face Backlash Over Jokes About Male Staff At Yuvaa Panel, Video Goes Viral",
-        "url": "https://www.filmibeat.com/bollywood/viral/2026/kusha-kapila-swati-sachdeva-face-backlash-over-jokes-about-male-staff-yuvaa-panel-video-goes-viral-542669.html",
-        "published_date": "2026-12-30"
+        "title": "King Week 1 Worldwide Box Office: SRK's Film Beats Happy New Year Lifetime Collection But Fails To Touch 425Cr",
+        "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-week-1-worldwide-box-office-srks-film-beats-happy-new-year-lifetime-collection-but-fails-to-t-542835.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "OUTAGE",
+      "clue": "New Year's Eve digital banking disruption reported by ICICI and SBI customers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ICICI, SBI, BoB, PNB customers faces major banking outage on New Year's Eve",
+        "url": "https://argusenglish.in/india/icici-sbi-bob-pnb-customers-faces-major-banking-outage-on-new-years-eve",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "SACNILK",
-      "clue": "Box office tracking website that reported Irandu Vaanam's Day 5 figures",
+      "row": 4,
+      "col": 8,
+      "answer": "SOUL",
+      "clue": "Pure spirit, in Anup Jalota's defence of Neetu Kapoor enjoying music in Dubai",
       "topic": "entertainment",
       "source": {
-        "title": "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal And Mamitha Baiju's Film Nears ₹55 Crore Worldwide",
-        "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-box-office-collection-day-5-vishnu-vishal-mamitha-baiju-film-nears-55-crore-worldwide-542665.html",
-        "published_date": "2026-12-30"
+        "title": "Anup Jalota Backs Neetu Kapoor Amid Row Over Partying With Pak Actor Humayun Saeed: A Pure Soul Enjoying Music",
+        "url": "https://www.filmibeat.com/bollywood/news/2026/anup-jalota-backs-neetu-kapoor-amid-row-over-partying-with-pak-actor-humayun-saeed-a-pure-soul-enjo-542781.html",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 3,
-      "answer": "TALLY",
-      "clue": "Monday's ₹15.35 crore box office total for King before Tuesday's dip",
-      "topic": "entertainment",
+      "row": 6,
+      "col": 4,
+      "answer": "GRIT",
+      "clue": "Determination rewarded over big names on lively Test decks in 2026",
+      "topic": "sports",
       "source": {
-        "title": "King Box Office Day 6: Shah Rukh Khan, Suhana Khan-starrer nears ₹200 crore in India, hits ₹383.68 cr worldwide",
-        "url": "https://argusenglish.in/entertainment/king-box-office-day-6-shah-rukh-khan-suhana-khan-starrer-nears-200-crore-in-india-hits-38368-cr",
-        "published_date": "2026-12-30"
+        "title": "Test Team of the Year 2026: Travis Head, Joe Root, Temba Bavuma Lead Star-Studded XI",
+        "url": "https://www.mykhel.com/cricket/test-team-of-the-year-2026-travis-head-joe-root-temba-bavuma-lead-star-studded-xi-463539.html",
+        "published_date": "2026-12-31"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 5,
+      "row": 7,
       "col": 1,
-      "answer": "PRAGG",
-      "clue": "Short moniker for India's chess ace who defeated Magnus Carlsen",
-      "topic": "sports",
+      "answer": "AWARDS",
+      "clue": "Annual KBS honours recognising top Korean dramas and on-screen pairings",
+      "topic": "entertainment",
       "source": {
-        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen",
-        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
-        "published_date": "2026-12-30"
+        "title": "2026 KBS Drama Awards Full Winners List: Lee Jo-Ahn Bags Best Rookie; WHO Will Win Best Actor/Actress?",
+        "url": "https://www.filmibeat.com/korean/kbs-drama-awards-2026-full-winners-list-with-name-best-actor-actress-kdrama-daesang-grand-prize-542833.html",
+        "published_date": "2026-12-31"
       }
     },
     {
-      "id": "7D",
-      "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "GOGOI",
-      "clue": "Akhil ___, the Sivasagar MLA who criticised remarks against flood protesters",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Assam: Akhil Gogoi Slams Shrinkhal Chaliha Over Flood Protest Remarks",
-        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/akhil-gogoi-shrinkhal-chaliha-sivasagar-flood-protest-12962603",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "8A",
+      "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "BYPOLL",
-      "clue": "Special Assam vote for three BTC seats, including 40-Rowta",
+      "row": 9,
+      "col": 4,
+      "answer": "TENURE",
+      "clue": "Two-year term set for India's newly formed Delimitation Commission",
       "topic": "current_affairs",
       "source": {
-        "title": "Assam: Counting for BTC Bypoll Underway; BPF Takes Early Lead in Rowta",
-        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/btc-bypoll-fadaram-boro-rowta-counting-lead-12962577",
-        "published_date": "2026-12-30"
+        "title": "Centre Constitutes Delimitation Commission, Justice Satish Chandra Sharma Named Chairperson",
+        "url": "https://www.pratidintime.com/national/centre-constitutes-delimitation-commission-justice-satish-chandra-sharma-named-chairperson-12966983",
+        "published_date": "2026-12-31"
       }
     }
   ],
@@ -131,114 +131,114 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "KUSHA"
-        },
-        {
-          "word": "6A",
-          "guess": "PRAGG"
-        },
-        {
-          "word": "7D",
-          "guess": "GOGOI"
-        },
-        {
-          "word": "8A",
-          "guess": "BYPOLL"
-        },
-        {
           "word": "5D",
-          "guess": "DAILY"
-        },
-        {
-          "word": "2D",
-          "guess": "TRACKERS"
-        },
-        {
-          "word": "1A",
-          "guess": "TELEGRAPH"
+          "guess": "GRIT"
         },
         {
           "word": "4D",
-          "guess": "SACNILK"
+          "guess": "SOUL"
+        },
+        {
+          "word": "2A",
+          "guess": "MANPOWER"
+        },
+        {
+          "word": "3D",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "6A",
+          "guess": "AWARDS"
+        },
+        {
+          "word": "1D",
+          "guess": "MOMENTS"
+        },
+        {
+          "word": "3A",
+          "guess": "OVERSEAS"
+        },
+        {
+          "word": "7A",
+          "guess": "TENURE"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "KUSHA"
-        },
-        {
           "word": "4D",
-          "guess": "SACNILK"
-        },
-        {
-          "word": "5D",
-          "guess": "CRORE"
+          "guess": "SOUL"
         },
         {
           "word": "6A",
-          "guess": "PRAGG"
+          "guess": "AWARDS"
         },
         {
-          "word": "7D",
-          "guess": "GOGOI"
+          "word": "3A",
+          "guess": "OVERSEAS"
         },
         {
-          "word": "8A",
-          "guess": "BYPOLL"
+          "word": "5D",
+          "guess": "GRIT"
         },
         {
-          "word": "2D",
-          "guess": "OPTASPORTS"
+          "word": "1D",
+          "guess": "MOMENTS"
         },
         {
-          "word": "1A",
-          "guess": "GUARDIAN"
+          "word": "3D",
+          "guess": "OUTAGE"
+        },
+        {
+          "word": "2A",
+          "guess": "POTENTIAL"
+        },
+        {
+          "word": "7A",
+          "guess": "TENURE"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "3D",
+          "guess": "OUTAGE"
+        },
+        {
           "word": "3A",
-          "guess": "KUSHA"
-        },
-        {
-          "word": "7D",
-          "guess": "GOGOI"
-        },
-        {
-          "word": "6A",
-          "guess": "PRAGG"
-        },
-        {
-          "word": "8A",
-          "guess": "BYPOLL"
-        },
-        {
-          "word": "5D",
-          "guess": "DAILY"
+          "guess": "OVERSEAS"
         },
         {
           "word": "4D",
-          "guess": "SACNILK"
+          "guess": "SOUL"
         },
         {
-          "word": "2D",
-          "guess": "SOFASORE"
+          "word": "6A",
+          "guess": "AWARDS"
         },
         {
-          "word": "1A",
-          "guess": "INTERCEPT"
+          "word": "5D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "TENURE"
+        },
+        {
+          "word": "1D",
+          "guess": "MOMENTS"
+        },
+        {
+          "word": "2A",
+          "guess": "POTENTIAL"
         }
       ],
       "gave_up": false,

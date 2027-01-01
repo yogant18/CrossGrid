@@ -234,4 +234,15 @@ Old entries are never deleted. Mistakes get a correction entry.
 - What we changed: vercel.json in the root folder now says that web/ is the output folder. README.md has the link and two animations made from the real website.
 - How we checked it: the main link gives 200 and /run.py, /config.json, /final/final-1.json and /.env give 404. A full puzzle was played on the live site at laptop size and two phone sizes with no console errors.
 - What I should learn from this: open the live link and test it. "Deployed" does not mean "works".
-- Git commit: feab7bb (vercel.json), README with the next commit
+- Git commit: feab7bb (vercel.json), eac2dfd (README)
+
+## [22] Final days moved to 29-31 December
+- Date and time: 2027-01-01 21:02 +0530
+- Type: change
+- What we wanted: final puzzles that include the day before the new submission date, 2027-01-01.
+- What we changed: submission_date in config.json, and nothing else in the agents. No training. `python run.py final` and `python run.py compare` were run once. The old results moved to runs/archive/submission-2026-12-31/.
+- What happened: on 31 December the learned policy got 5/5/5 and the starting policy 8/7/6. Average distance over the 3 days: learned 0.667, starting 0.556.
+- Problems found: (a) the website saved progress by puzzle name, so old progress would appear in a new puzzle. It now uses the date too. (b) One test read the real submission date from config.json, so it was tied to one day. It now uses its own date. (c) The README animation showed the old puzzle and numbers, so it was recorded again.
+- How we checked it: 29 and 30 December are identical to the first run, check_puzzle.py gives PASS for all 3 files, and all tests pass.
+- What I should learn from this: a real date in a test breaks when the date moves.
+- Git commit: added with the next commit

@@ -2,15 +2,6 @@
   "policy_version": 5,
   "puzzles": {
     "final-1": {
-      "news_date": "2026-12-28",
-      "scores": {
-        "sports_fan": 7,
-        "entertainment_fan": 6,
-        "current_affairs_fan": 5
-      },
-      "distance": 0.333
-    },
-    "final-2": {
       "news_date": "2026-12-29",
       "scores": {
         "sports_fan": 3,
@@ -19,7 +10,7 @@
       },
       "distance": 1.667
     },
-    "final-3": {
+    "final-2": {
       "news_date": "2026-12-30",
       "scores": {
         "sports_fan": 7,
@@ -27,6 +18,15 @@
         "current_affairs_fan": 6
       },
       "distance": 0.333
+    },
+    "final-3": {
+      "news_date": "2026-12-31",
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "distance": 0.0
     }
   }
 }

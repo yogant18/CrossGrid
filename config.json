@@ -1,5 +1,5 @@
 {
-  "submission_date": "2026-12-31",
+  "submission_date": "2027-01-01",
   "training_dates": ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"],
   "models": {
     "clues": "gemini-helium",

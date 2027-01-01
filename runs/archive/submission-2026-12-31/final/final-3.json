@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#EARNINGS",
+    "B#R####O#",
+    "Y#T#P##P#",
+    "PRETORIA#",
+    "O#T#D##L#",
+    "L#A#I####",
+    "L##SURBHI",
+    "####M####",
+    "PALASH###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "EARNINGS",
+      "clue": "Cumulative ticket-sale returns nearing ₹55 crore worldwide for a surging Tamil romantic drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal And Mamitha Baiju's Film Nears ₹55 Crore Worldwide",
+        "url": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-box-office-collection-day-5-vishnu-vishal-mamitha-baiju-film-nears-55-crore-worldwide-542665.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ARTETA",
+      "clue": "Surname of the Arsenal manager hoping to beat Fulham and stay top",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal Aim To Finish 2026 On A High Against London Rivals Fulham",
+        "url": "https://www.mykhel.com/football/arsenal-aim-to-finish-2026-on-a-high-against-london-rivals-fulham-463433.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GOPAL",
+      "clue": "First name of the honest Rajkot resident who handed in a cricketer's wallet",
+      "topic": "sports",
+      "source": {
+        "title": "Janith Liyanage Gets Lost Wallet Back in Pune After Stranger's Heartwarming Gesture in Rajkot",
+        "url": "https://www.mykhel.com/cricket/janith-liyanage-gets-lost-wallet-back-in-pune-after-rajkot-resident-kind-gesture-463409.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BYPOLL",
+      "clue": "Special vote for three BTC seats, including Assam's 40-Rowta constituency",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam: Counting for BTC Bypoll Underway; BPF Takes Early Lead in Rowta",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/btc-bypoll-fadaram-boro-rowta-counting-lead-12962577",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PODIUMS",
+      "clue": "Top-three Formula 1 finishes that Mercedes driver Kimi Antonelli reached 18 times",
+      "topic": "sports",
+      "source": {
+        "title": "Year Ender 2026: Legends fade, new stars reign as defining sports moments light up 2026",
+        "url": "https://argusenglish.in/sports/year-ender-2026-legends-fade-new-stars-reign-as-defining-sports-moments-light-up-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PRETORIA",
+      "clue": "City of the SA20 franchise that dropped Corbin Bosch a year after Paarl",
+      "topic": "sports",
+      "source": {
+        "title": "Wildcard to Champion: How a Friday Call Revived Corbin Bosch at MI Cape Town",
+        "url": "https://www.mykhel.com/cricket/wildcard-to-champion-how-a-friday-call-revived-corbin-bosch-at-mi-cape-town-sa20-news-463439.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SURBHI",
+      "clue": "First name of the Ishaqbaaz actress stepping behind the camera as Netflix producer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ishk Dum Aur Idli Rasam On Netflix: Surbhi Chandna On Challenges Of Becoming Producer- EXCLUSIVE",
+        "url": "https://www.filmibeat.com/ott/ishk-dum-aur-idli-rasam-netflix-surbhi-chandna-challenges-becoming-producer-new-projects-plan-542697.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PALASH",
+      "clue": "First name of the CYSA general secretary seeking a public apology from Congress",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chutia Yuva Sanmilan Condemns IYC Post, Demands Public Apology",
+        "url": "https://www.pratidintime.com/latest-assam-news-breaking-news-assam/chutia-yuva-sanmilan-condemns-iyc-post-demands-public-apology-12964601",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "3D",
+          "guess": "GOPAL"
+        },
+        {
+          "word": "1A",
+          "guess": "EARNINGS"
+        },
+        {
+          "word": "6A",
+          "guess": "PRETORIA"
+        },
+        {
+          "word": "5D",
+          "guess": "PODIUMS"
+        },
+        {
+          "word": "7A",
+          "guess": "SURBHI"
+        },
+        {
+          "word": "4D",
+          "guess": "BYPOLL"
+        },
+        {
+          "word": "8A",
+          "guess": "BITUPAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SURBHI"
+        },
+        {
+          "word": "1A",
+          "guess": "EARNINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "BYPOLL"
+        },
+        {
+          "word": "3D",
+          "guess": "GENESIS"
+        },
+        {
+          "word": "8A",
+          "guess": "BIDYUT"
+        },
+        {
+          "word": "6A",
+          "guess": "PRETORIA"
+        },
+        {
+          "word": "5D",
+          "guess": "PODIUMS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IRANDU"
+        },
+        {
+          "word": "4D",
+          "guess": "BYPOLL"
+        },
+        {
+          "word": "8A",
+          "guess": "PALASH"
+        },
+        {
+          "word": "7A",
+          "guess": "SURBHI"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "3D",
+          "guess": "MANOJ"
+        },
+        {
+          "word": "6A",
+          "guess": "PRETORIA"
+        },
+        {
+          "word": "5D",
+          "guess": "PODIUMS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -12,7 +12,7 @@
   <a href="https://crossgrid-five.vercel.app/"><img src="docs/media/demo-3d.webp" width="860" alt="The CrossGrid website on a turning laptop and phone: solving a puzzle, the finish animation, the AI replay and the learning charts"></a>
 </p>
 
-<p align="center"><sub>The real website, played by a script. Spoiler: it shows the answers of the 30 December puzzle.</sub></p>
+<p align="center"><sub>The real website, played by a script. Spoiler: it shows the answers of the 31 December puzzle.</sub></p>
 
 On the website you can play the 3 final crosswords, race the three AI readers and replay their guesses, and see how the puzzle maker learned.
 
@@ -31,9 +31,9 @@ Target: each persona solves 5 or 6 of the 8 words.
 
 | Average distance from the target (lower is better) | Learned settings | Starting settings |
 |---|---|---|
-| 3 unseen days | 0.778 | **0.333** |
+| 3 unseen days | 0.667 | **0.556** |
 
-**No, not in the real test.** Scores moved closer to the target in training (distance 2.0 in round 1, 0.667 in round 5), but on 3 unseen days the learned settings did worse than the starting ones. See [docs/ONE_PAGE_FACTS.md](docs/ONE_PAGE_FACTS.md).
+**No, not in the real test.** Scores moved closer to the target in training (distance 2.0 in round 1, 0.667 in round 5), but on 3 unseen days (29 to 31 December) the learned settings did slightly worse than the starting ones. On 31 December alone they did better: all three personas solved 5. See [docs/ONE_PAGE_FACTS.md](docs/ONE_PAGE_FACTS.md).
 
 ## Where to look
 
@@ -43,6 +43,7 @@ Target: each persona solves 5 or 6 of the 8 words.
 | Improvement log, written by the code | `runs/train/improvement_log.md` and `.json` |
 | Every version of the policy | `runs/train/policy_v0.json` to `policy_v5.json` |
 | Starting policy on the final days | `runs/compare/` |
+| The earlier final puzzles, for 28 to 30 December | `runs/archive/submission-2026-12-31/` |
 | All runs, choices and problems | `docs/` |
 
 ## Website
@@ -99,5 +100,5 @@ run.py      the commands
 - Three final days and one play each is a small test.
 - Articles are cut to 1,500 characters. The brief says personas read full articles.
 - The player model already knows many facts, so it is stronger than a normal reader.
-- Free news arrives 24 hours late, so the last final day was incomplete.
+- Free news arrives 24 hours late, so the last two final days were incomplete.
 - Article text is not in this repo, because it is not ours to publish. Every clue links to its source.

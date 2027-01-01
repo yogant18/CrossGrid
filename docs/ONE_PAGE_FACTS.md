@@ -32,15 +32,19 @@ Only real results. Write the note itself in your own words.
 - 5 of its 12 checked predictions came true.
 
 ## Did it improve?
-**Not proven. On the 3 unseen final days it did worse.**
+**Not proven. On the 3 unseen final days it did slightly worse.**
 
 | Final day | Learned policy | Distance | Starting policy | Distance |
 |---|---|---|---|---|
-| 28 Dec | 7 / 6 / 5 | 0.333 | 7 / 6 / 6 | 0.333 |
 | 29 Dec | 3 / 5 / 2 | 1.667 | 7 / 7 / 6 | 0.667 |
 | 30 Dec | 7 / 6 / 6 | 0.333 | 6 / 5 / 6 | 0.0 |
-| **Average** | | **0.778** | | **0.333** |
+| 31 Dec | 5 / 5 / 5 | 0.0 | 8 / 7 / 6 | 1.0 |
+| **Average** | | **0.667** | | **0.556** |
 
+- Scores inside 5-6: learned 6 of 9, starting 5 of 9.
+- On 31 December the learned policy was better and hit the target for all three personas. On 29 and 30 December the starting policy was better.
+- We first made final puzzles for 28 to 30 December. The submission date then moved to 1 January 2027, so the final days moved to 29 to 31 December, with no new training. The results for 29 and 30 December are exactly the same as before.
+- With 28 December included (0.333 for both), the averages over 4 days are 0.583 learned and 0.5 starting.
 - Scores are in the order sports_fan / entertainment_fan / current_affairs_fan.
 - The distance fell during training, but the news also changed every round.
 - The starting policy scored 8/8/8 on the first training day and much closer to target on the final days. The day's news matters a lot.
@@ -60,6 +64,6 @@ Only real results. Write the note itself in your own words.
 - It never gets bored. It stops only because code counts its misses.
 
 ## Limits to mention
-- News for 30 December was incomplete, because free articles arrive 24 hours late.
+- News for 30 and 31 December was incomplete, because free articles arrive 24 hours late.
 - The four Indian publishers do not ban AI use in what we read, but they did not give permission.
 - An LLM checks the clues, and it may miss mistakes.

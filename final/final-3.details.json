@@ -1,23 +1,23 @@
 {
   "policy_version": 5,
-  "candidates": 125,
+  "candidates": 111,
   "crossings": 8,
   "dropped": [],
   "words": [
     {
       "id": "1A",
-      "answer": "EARNINGS",
-      "clue": "Cumulative ticket-sale returns nearing ₹55 crore worldwide for a surging Tamil romantic drama",
-      "topic": "entertainment",
-      "length": 8,
+      "answer": "LANDSCAPE",
+      "clue": "The overall T20I scene dominated by India during its 2026 World Cup year",
+      "topic": "sports",
+      "length": 9,
       "in_headline": false,
-      "familiarity": 4,
-      "directness": 1
+      "familiarity": 3,
+      "directness": 3
     },
     {
       "id": "2D",
-      "answer": "ARTETA",
-      "clue": "Surname of the Arsenal manager hoping to beat Fulham and stay top",
+      "answer": "ANCHOR",
+      "clue": "Steady batting role filled by New Zealand's Henry Nicholls with quiet graft",
       "topic": "sports",
       "length": 6,
       "in_headline": false,
@@ -26,62 +26,62 @@
     },
     {
       "id": "3D",
-      "answer": "GOPAL",
-      "clue": "First name of the honest Rajkot resident who handed in a cricketer's wallet",
-      "topic": "sports",
-      "length": 5,
+      "answer": "CLIENTS",
+      "clue": "Luxury shoppers controversially compared to dairy cows by Kering's boss",
+      "topic": "entertainment",
+      "length": 7,
       "in_headline": false,
-      "familiarity": 3,
-      "directness": 3
+      "familiarity": 4,
+      "directness": 1
     },
     {
-      "id": "4D",
-      "answer": "BYPOLL",
-      "clue": "Special vote for three BTC seats, including Assam's 40-Rowta constituency",
-      "topic": "current_affairs",
-      "length": 6,
-      "in_headline": true,
+      "id": "4A",
+      "answer": "CASTING",
+      "clue": "Unconfirmed lineup choices for Disney's sixth pirate sequel",
+      "topic": "entertainment",
+      "length": 7,
+      "in_headline": false,
       "familiarity": 3,
-      "directness": 2
+      "directness": 1
     },
     {
       "id": "5D",
-      "answer": "PODIUMS",
-      "clue": "Top-three Formula 1 finishes that Mercedes driver Kimi Antonelli reached 18 times",
+      "answer": "VENUES",
+      "clue": "Host cities and grounds like Kolkata, Nagpur, and The Oval",
       "topic": "sports",
-      "length": 7,
-      "in_headline": false,
+      "length": 6,
+      "in_headline": true,
       "familiarity": 3,
       "directness": 3
     },
     {
       "id": "6A",
-      "answer": "PRETORIA",
-      "clue": "City of the SA20 franchise that dropped Corbin Bosch a year after Paarl",
-      "topic": "sports",
-      "length": 8,
+      "answer": "TENURE",
+      "clue": "Two-year stretch set for India's newly formed constituency-redrawing panel",
+      "topic": "current_affairs",
+      "length": 6,
       "in_headline": false,
       "familiarity": 3,
-      "directness": 3
+      "directness": 2
     },
     {
       "id": "7A",
-      "answer": "SURBHI",
-      "clue": "First name of the Ishaqbaaz actress stepping behind the camera as Netflix producer",
+      "answer": "BASH",
+      "clue": "Lively Dubai year-end get-together that put famous guests in hot water",
       "topic": "entertainment",
-      "length": 6,
+      "length": 4,
       "in_headline": true,
       "familiarity": 3,
       "directness": 1
     },
     {
       "id": "8A",
-      "answer": "PALASH",
-      "clue": "First name of the CYSA general secretary seeking a public apology from Congress",
+      "answer": "TRANSFERS",
+      "clue": "Digital money movements that failed during New Year's Eve bank glitches",
       "topic": "current_affairs",
-      "length": 6,
+      "length": 9,
       "in_headline": false,
-      "familiarity": 2,
+      "familiarity": 4,
       "directness": 2
     }
   ]

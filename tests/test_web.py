@@ -45,7 +45,8 @@ class WebTests(unittest.TestCase):
     def test_real_results_are_shown(self):
         log = read_json(ROOT / "runs" / "train" / "improvement_log.json")
         self.assertEqual([r["scores"] for r in self.data["rounds"]], [e["scores"] for e in log])
-        self.assertEqual((self.data["final"]["learned"], self.data["final"]["starting"]), (0.778, 0.333))
+        self.assertEqual((self.data["final"]["learned"], self.data["final"]["starting"]), (0.667, 0.556))
+        self.assertIn("The learned settings lost to the starting settings", (self.out / "app.js").read_text(encoding="utf-8"))
         checked = [c["came_true"] for r in self.data["rounds"] for c in r["changes"] if c["came_true"] is not None]
         self.assertEqual((sum(checked), len(checked)), (5, 12))
 

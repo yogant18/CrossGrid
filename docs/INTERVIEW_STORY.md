@@ -24,7 +24,13 @@ Only true things go here. "Solved" means built and tested.
 - Only 2 of 15 scores were inside 5-6, and 5 of 12 predictions came true.
 - *Is it learning?* "It moved closer, but each round had different news, so training alone cannot prove it. The comparison on the 3 final days is the better test, and it is still small."
 
-## What happened on the 3 unseen days
+## What happened on the 3 unseen days (29 to 31 December, the submitted puzzles)
+
+- Learned policy: average distance 0.667. Starting policy: 0.556. The learned policy did slightly worse.
+- 29 December was bad for the learned policy (3/5/2). 31 December was good (5/5/5, against 8/7/6 for the starting policy).
+- *Why did the days change?* "The submission date moved to 1 January, so the last 3 days moved by one. I did not train again. The results for 29 and 30 December stayed exactly the same, and I kept the old files."
+
+## The first final run (28 to 30 December)
 
 - Learned policy: average distance 0.778. Starting policy: 0.333. The learned policy did worse.
 - Most of the difference came from 29 December, where the scores were 3/5/2.
